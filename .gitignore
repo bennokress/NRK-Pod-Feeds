@@ -102,3 +102,7 @@ Thumbs.db
 # Tmp
 tests/**
 *.tmp
+
+# Working state of Claude Code on this Mac: run state of implement-spec and its worktrees.
+.claude/implement-spec/
+.claude/worktrees/

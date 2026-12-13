@@ -1,0 +1,14 @@
+{
+  "prefix": {
+    "mode": "conventional"
+  },
+  "build": [],
+  "test": [],
+  "lint": false,
+  "branching": {
+    "work": "feature",
+    "merge": "merge-commit",
+    "pullRequest": "merge",
+    "remote": "origin"
+  }
+}
