@@ -1,0 +1,58 @@
+{
+  "version": "1.2.0",
+  "title": "Fem av sju!",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen 21",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Dagsrevyen 21",
+      "img": "https://nrk-od-world-09.akamaized.net/open/ps/nnfa/nnfa21121326/b8dce84b-5.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 29,
+      "title": "Lapid om Palestina",
+      "img": "https://nrk-od-world-09.akamaized.net/open/ps/nnfa/nnfa21121326/b8dce84b-5.smil/thumb.jpg?t=55&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 115,
+      "title": "Hamas om Lapid",
+      "img": "https://nrk-od-world-09.akamaized.net/open/ps/nnfa/nnfa21121326/b8dce84b-5.smil/thumb.jpg?t=140&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 123,
+      "title": "Eisenkot møter Trump",
+      "img": "https://nrk-od-world-09.akamaized.net/open/ps/nnfa/nnfa21121326/b8dce84b-5.smil/thumb.jpg?t=148&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 140,
+      "title": "Serbia",
+      "img": "https://nrk-od-world-09.akamaized.net/open/ps/nnfa/nnfa21121326/b8dce84b-5.smil/thumb.jpg?t=166&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 210,
+      "title": "Økt nettleie",
+      "img": "https://nrk-od-world-09.akamaized.net/open/ps/nnfa/nnfa21121326/b8dce84b-5.smil/thumb.jpg?t=236&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 317,
+      "title": "Allergi",
+      "img": "https://nrk-od-world-09.akamaized.net/open/ps/nnfa/nnfa21121326/b8dce84b-5.smil/thumb.jpg?t=343&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 438,
+      "title": "Eliteserien",
+      "img": "https://nrk-od-world-09.akamaized.net/open/ps/nnfa/nnfa21121326/b8dce84b-5.smil/thumb.jpg?t=463&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 510,
+      "title": "Været",
+      "img": "https://nrk-od-world-09.akamaized.net/open/ps/nnfa/nnfa21121326/b8dce84b-5.smil/thumb.jpg?t=535&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 557,
+      "title": "AVSLUTT",
+      "img": "https://nrk-od-world-09.akamaized.net/open/ps/nnfa/nnfa21121326/b8dce84b-5.smil/thumb.jpg?t=576.55&scale=1920x1080&v=high"
+    }
+  ]
+}
