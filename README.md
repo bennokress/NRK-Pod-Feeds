@@ -1,9 +1,9 @@
 # NRK News as Video Podcasts
 
-![update-video-feeds badge](https://github.com/bennokress/nrk-pod-feeds/actions/workflows/update_video_feeds.yml/badge.svg)
-![ci badge](https://github.com/bennokress/nrk-pod-feeds/actions/workflows/ci.yml/badge.svg)
+![update-video-feeds badge](https://github.com/bennokress/NRK-Pod-Feeds/actions/workflows/update_video_feeds.yml/badge.svg)
+![ci badge](https://github.com/bennokress/NRK-Pod-Feeds/actions/workflows/ci.yml/badge.svg)
 
-Unofficial video podcast feeds for NRK's news programmes. Each feed carries the latest 10 episodes and is refreshed hourly via GitHub Actions. The main Dagsrevyen feed automatically substitutes the same-day international edition on days when the regular broadcast is geo-blocked outside Norway, so the feed stays playable from any region. **[You can subscribe to the feeds from the feed page](https://bennokress.github.io/nrk-pod-feeds/)**.
+Unofficial video podcast feeds for NRK's news programmes. Each feed carries the latest 10 episodes and is refreshed hourly via GitHub Actions. The main Dagsrevyen feed automatically substitutes the same-day international edition on days when the regular broadcast is geo-blocked outside Norway, so the feed stays playable from any region. **[You can subscribe to the feeds from the feed page](https://bennokress.github.io/NRK-Pod-Feeds/)**.
 
 ## Why did I build this
 
