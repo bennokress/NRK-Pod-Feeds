@@ -30,7 +30,7 @@ from common.muxer import pick_best_variant, mux_to_mp4
 
 podgen_agent = f"nrk-pod-feeder v{get_version()} (with help from python-podgen)"
 tv_programs_cfg_file = "tv_programs.json"
-web_url = "https://bennokress.github.io/nrk-pod-feeds"
+web_url = "https://bennokress.github.io/NRK-Pod-Feeds"
 
 # HLS video MIME type
 VIDEO_MIME_TYPE = "application/vnd.apple.mpegurl"
@@ -42,7 +42,7 @@ episode_chapters = {}
 PODCAST_NS = 'https://podcastindex.org/namespace/1.0'
 
 # Podcasting 2.0 JSON chapters
-JSDELIVR_BASE = "https://cdn.jsdelivr.net/gh/bennokress/nrk-pod-feeds@main/docs/chapters"
+JSDELIVR_BASE = "https://cdn.jsdelivr.net/gh/bennokress/NRK-Pod-Feeds@main/docs/chapters"
 CHAPTERS_DIR = "docs/chapters"
 
 # Track episode metadata for JSON chapters (keyed by video URL)
@@ -271,6 +271,8 @@ def add_podcasting2_tags_to_rss(
     if channel is not None:
         # Generate podcast:guid from the supplied feed URL (or default to the
         # public GitHub Pages URL pattern for series that publish there).
+        # The lowercase path is the URL before the repository was renamed to
+        # NRK-Pod-Feeds. It stays, because podcast:guid must never change.
         guid_feed_url = feed_url or f"https://bennokress.github.io/nrk-pod-feeds/rss/video/{series_id}.xml"
         guid = generate_podcast_guid(guid_feed_url)
 
