@@ -1,0 +1,63 @@
+{
+  "version": "1.2.0",
+  "title": "Fortsatt full overtenning",
+  "author": "NRK",
+  "podcastName": "Kveldsnytt",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "VIGNETT",
+      "img": "https://nrk-od-world-99.akamaized.net/open/ps/nnfa/nnfa23121026/d8b307cd-8.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 39,
+      "title": "Brann Trondheim Spektrum",
+      "img": "https://nrk-od-world-99.akamaized.net/open/ps/nnfa/nnfa23121026/d8b307cd-8.smil/thumb.jpg?t=65&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 58,
+      "title": "Direkte:",
+      "img": "https://nrk-od-world-99.akamaized.net/open/ps/nnfa/nnfa23121026/d8b307cd-8.smil/thumb.jpg?t=84&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 616,
+      "title": "Direkte:",
+      "img": "https://nrk-od-world-99.akamaized.net/open/ps/nnfa/nnfa23121026/d8b307cd-8.smil/thumb.jpg?t=641&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 822,
+      "title": "Folk om brannen",
+      "img": "https://nrk-od-world-99.akamaized.net/open/ps/nnfa/nnfa23121026/d8b307cd-8.smil/thumb.jpg?t=847&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 899,
+      "title": "Ordføreren rystet",
+      "img": "https://nrk-od-world-99.akamaized.net/open/ps/nnfa/nnfa23121026/d8b307cd-8.smil/thumb.jpg?t=924&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1004,
+      "title": "Israel ny statsminister",
+      "img": "https://nrk-od-world-99.akamaized.net/open/ps/nnfa/nnfa23121026/d8b307cd-8.smil/thumb.jpg?t=1030&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1070,
+      "title": "EM håndball",
+      "img": "https://nrk-od-world-99.akamaized.net/open/ps/nnfa/nnfa23121026/d8b307cd-8.smil/thumb.jpg?t=1096&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1155,
+      "title": "Fotball",
+      "img": "https://nrk-od-world-99.akamaized.net/open/ps/nnfa/nnfa23121026/d8b307cd-8.smil/thumb.jpg?t=1181&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1270,
+      "title": "Været Kveldsnytt",
+      "img": "https://nrk-od-world-99.akamaized.net/open/ps/nnfa/nnfa23121026/d8b307cd-8.smil/thumb.jpg?t=1295&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1327,
+      "title": "AVSLUTT",
+      "img": "https://nrk-od-world-99.akamaized.net/open/ps/nnfa/nnfa23121026/d8b307cd-8.smil/thumb.jpg?t=1353&scale=1920x1080&v=high"
+    }
+  ]
+}

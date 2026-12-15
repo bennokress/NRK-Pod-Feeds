@@ -1,0 +1,88 @@
+{
+  "version": "1.2.0",
+  "title": "Fryktkultur på norske restaurantkjøkken",
+  "author": "NRK",
+  "podcastName": "Dagsnytt 18",
+  "chapters": [
+    {
+      "startTime": 7,
+      "title": "Dagsnytt atten",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa56121426/818050d3-5.smil/thumb.jpg?t=32&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 57,
+      "title": "G20-møte i Miami",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa56121426/818050d3-5.smil/thumb.jpg?t=83&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 160,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa56121426/818050d3-5.smil/thumb.jpg?t=186&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 169,
+      "title": "G20-møte i Miami",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa56121426/818050d3-5.smil/thumb.jpg?t=195&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 989,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa56121426/818050d3-5.smil/thumb.jpg?t=1014&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 993,
+      "title": "Økning i nettleien",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa56121426/818050d3-5.smil/thumb.jpg?t=1019&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1474,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa56121426/818050d3-5.smil/thumb.jpg?t=1500&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1485,
+      "title": "Fryktkultur på restauranter",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa56121426/818050d3-5.smil/thumb.jpg?t=1510&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2153,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa56121426/818050d3-5.smil/thumb.jpg?t=2178&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2164,
+      "title": "Preses mot KrF",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa56121426/818050d3-5.smil/thumb.jpg?t=2189&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2613,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa56121426/818050d3-5.smil/thumb.jpg?t=2639&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2623,
+      "title": "Erstatning til brannkonstabler",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa56121426/818050d3-5.smil/thumb.jpg?t=2649&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3061,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa56121426/818050d3-5.smil/thumb.jpg?t=3086&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3074,
+      "title": "Eiendomsmeglere på TikTok",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa56121426/818050d3-5.smil/thumb.jpg?t=3099&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3516,
+      "title": "AVSLUTNING",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa56121426/818050d3-5.smil/thumb.jpg?t=3542&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3525,
+      "title": "SLUTTKJENNING",
+      "img": "https://nrk-od-world-33.akamaized.net/open/ps/nnfa/nnfa56121426/818050d3-5.smil/thumb.jpg?t=3543.72&scale=1920x1080&v=high"
+    }
+  ]
+}
