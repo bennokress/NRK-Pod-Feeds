@@ -1,0 +1,133 @@
+{
+  "version": "1.2.0",
+  "title": "Intens jakt på drapsmann",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen",
+  "chapters": [
+    {
+      "startTime": 11,
+      "title": "Dagsrevyen",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa19121426/327c9cbc-5.smil/thumb.jpg?t=37&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 78,
+      "title": "Direkte: Haugesund",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa19121426/327c9cbc-5.smil/thumb.jpg?t=103&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 143,
+      "title": "Sveio-drap",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa19121426/327c9cbc-5.smil/thumb.jpg?t=169&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 234,
+      "title": "Direkte: Sveio",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa19121426/327c9cbc-5.smil/thumb.jpg?t=260&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 368,
+      "title": "Gjest: Dennis Ravndal",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa19121426/327c9cbc-5.smil/thumb.jpg?t=393&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 475,
+      "title": "Elsparkesykler",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa19121426/327c9cbc-5.smil/thumb.jpg?t=501&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 586,
+      "title": "Nyhetsmeldinger",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa19121426/327c9cbc-5.smil/thumb.jpg?t=611&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 713,
+      "title": "Sekundærflyktninger",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa19121426/327c9cbc-5.smil/thumb.jpg?t=739&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 835,
+      "title": "Narkotika i posten",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa19121426/327c9cbc-5.smil/thumb.jpg?t=860&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 952,
+      "title": "Røyk i flyet",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa19121426/327c9cbc-5.smil/thumb.jpg?t=977&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1068,
+      "title": "G20-toppmøte",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa19121426/327c9cbc-5.smil/thumb.jpg?t=1094&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1165,
+      "title": "Direkte Miami",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa19121426/327c9cbc-5.smil/thumb.jpg?t=1191&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1340,
+      "title": "Utenriksnyheter",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa19121426/327c9cbc-5.smil/thumb.jpg?t=1366&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1474,
+      "title": "Gravlegging forskjeller",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa19121426/327c9cbc-5.smil/thumb.jpg?t=1499&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1614,
+      "title": "Frankrike",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa19121426/327c9cbc-5.smil/thumb.jpg?t=1639&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1688,
+      "title": "Direkte: Brussel",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa19121426/327c9cbc-5.smil/thumb.jpg?t=1713&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1770,
+      "title": "Gjest: Kjerstin Aukrust",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa19121426/327c9cbc-5.smil/thumb.jpg?t=1795&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1848,
+      "title": "Frankrike",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa19121426/327c9cbc-5.smil/thumb.jpg?t=1874&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1874,
+      "title": "Gjest: Kjerstin Aukrust",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa19121426/327c9cbc-5.smil/thumb.jpg?t=1900&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1946,
+      "title": "Direkte: Brussel",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa19121426/327c9cbc-5.smil/thumb.jpg?t=1972&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2017,
+      "title": "Sporten",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa19121426/327c9cbc-5.smil/thumb.jpg?t=2043&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2022,
+      "title": "Håndball-EM",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa19121426/327c9cbc-5.smil/thumb.jpg?t=2048&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2168,
+      "title": "Alpint",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa19121426/327c9cbc-5.smil/thumb.jpg?t=2193&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2256,
+      "title": "Skiskyting",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa19121426/327c9cbc-5.smil/thumb.jpg?t=2282&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2338,
+      "title": "Værmelding",
+      "img": "https://nrk-od-world-71.akamaized.net/open/ps/nnfa/nnfa19121426/327c9cbc-5.smil/thumb.jpg?t=2363&scale=1920x1080&v=high"
+    }
+  ]
+}

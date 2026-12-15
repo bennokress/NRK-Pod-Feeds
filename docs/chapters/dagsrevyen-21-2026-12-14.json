@@ -1,0 +1,48 @@
+{
+  "version": "1.2.0",
+  "title": "Mann pågrepet etter drapet i Sveio",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen 21",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Dagsrevyen 21",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa21121426/2aae1298-6.smil/thumb.jpg?t=26&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 32,
+      "title": "Drap i Sveio",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa21121426/2aae1298-6.smil/thumb.jpg?t=58&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 56,
+      "title": "Direkte:",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa21121426/2aae1298-6.smil/thumb.jpg?t=82&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 138,
+      "title": "G20-møte",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa21121426/2aae1298-6.smil/thumb.jpg?t=163&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 199,
+      "title": "Industridød",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa21121426/2aae1298-6.smil/thumb.jpg?t=224&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 317,
+      "title": "Ny E6 i Trøndelag",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa21121426/2aae1298-6.smil/thumb.jpg?t=342&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 422,
+      "title": "Været",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa21121426/2aae1298-6.smil/thumb.jpg?t=447&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 471,
+      "title": "AVSLUTT",
+      "img": "https://nrk-od-world-34.akamaized.net/open/ps/nnfa/nnfa21121426/2aae1298-6.smil/thumb.jpg?t=491.76&scale=1920x1080&v=high"
+    }
+  ]
+}
