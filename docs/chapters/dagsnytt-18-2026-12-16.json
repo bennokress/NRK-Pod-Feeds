@@ -1,0 +1,88 @@
+{
+  "version": "1.2.0",
+  "title": "Alvorlig lekkasje i Oslo",
+  "author": "NRK",
+  "podcastName": "Dagsnytt 18",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Dagsnytt atten",
+      "img": "https://nrk-od-world-82.akamaized.net/open/ps/nnfa/nnfa56121626/7cc14b84-6.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 62,
+      "title": "Overtid for deltidsansatte",
+      "img": "https://nrk-od-world-82.akamaized.net/open/ps/nnfa/nnfa56121626/7cc14b84-6.smil/thumb.jpg?t=88&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 897,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-82.akamaized.net/open/ps/nnfa/nnfa56121626/7cc14b84-6.smil/thumb.jpg?t=922&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 908,
+      "title": "Vannlekkasje Oslo",
+      "img": "https://nrk-od-world-82.akamaized.net/open/ps/nnfa/nnfa56121626/7cc14b84-6.smil/thumb.jpg?t=933&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1044,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-82.akamaized.net/open/ps/nnfa/nnfa56121626/7cc14b84-6.smil/thumb.jpg?t=1069&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1054,
+      "title": "Bør vi jobbe mer?",
+      "img": "https://nrk-od-world-82.akamaized.net/open/ps/nnfa/nnfa56121626/7cc14b84-6.smil/thumb.jpg?t=1080&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1595,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-82.akamaized.net/open/ps/nnfa/nnfa56121626/7cc14b84-6.smil/thumb.jpg?t=1621&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1605,
+      "title": "Flere på Flytoget",
+      "img": "https://nrk-od-world-82.akamaized.net/open/ps/nnfa/nnfa56121626/7cc14b84-6.smil/thumb.jpg?t=1631&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1921,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-82.akamaized.net/open/ps/nnfa/nnfa56121626/7cc14b84-6.smil/thumb.jpg?t=1946&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1930,
+      "title": "Manneparkering",
+      "img": "https://nrk-od-world-82.akamaized.net/open/ps/nnfa/nnfa56121626/7cc14b84-6.smil/thumb.jpg?t=1956&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2420,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-82.akamaized.net/open/ps/nnfa/nnfa56121626/7cc14b84-6.smil/thumb.jpg?t=2445&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2430,
+      "title": "Iskanten og lønnsomhet",
+      "img": "https://nrk-od-world-82.akamaized.net/open/ps/nnfa/nnfa56121626/7cc14b84-6.smil/thumb.jpg?t=2456&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2848,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-82.akamaized.net/open/ps/nnfa/nnfa56121626/7cc14b84-6.smil/thumb.jpg?t=2873&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2857,
+      "title": "Kjønnskvoter høyere utdanning",
+      "img": "https://nrk-od-world-82.akamaized.net/open/ps/nnfa/nnfa56121626/7cc14b84-6.smil/thumb.jpg?t=2883&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3535,
+      "title": "AVSLUTNING",
+      "img": "https://nrk-od-world-82.akamaized.net/open/ps/nnfa/nnfa56121626/7cc14b84-6.smil/thumb.jpg?t=3543.84&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3537,
+      "title": "SLUTTKJENNING",
+      "img": "https://nrk-od-world-82.akamaized.net/open/ps/nnfa/nnfa56121626/7cc14b84-6.smil/thumb.jpg?t=3543.84&scale=1920x1080&v=high"
+    }
+  ]
+}
