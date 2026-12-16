@@ -1,0 +1,53 @@
+{
+  "version": "1.2.0",
+  "title": "Permitteres på grunn av høye strømpriser",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen 21",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Dagsrevyen 21",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa21121526/256c209c-5.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 27,
+      "title": "Tung dag på smelteverket",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa21121526/256c209c-5.smil/thumb.jpg?t=53&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 138,
+      "title": "DAGSREVYPAKKE",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa21121526/256c209c-5.smil/thumb.jpg?t=164&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 236,
+      "title": "Resistente bakterier",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa21121526/256c209c-5.smil/thumb.jpg?t=262&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 357,
+      "title": "Endringer i lærerstudiet",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa21121526/256c209c-5.smil/thumb.jpg?t=382&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 458,
+      "title": "Romania",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa21121526/256c209c-5.smil/thumb.jpg?t=484&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 483,
+      "title": "Oscar-prisene",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa21121526/256c209c-5.smil/thumb.jpg?t=509&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 516,
+      "title": "Været",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa21121526/256c209c-5.smil/thumb.jpg?t=541&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 564,
+      "title": "AVSLUTT",
+      "img": "https://nrk-od-world-58.akamaized.net/open/ps/nnfa/nnfa21121526/256c209c-5.smil/thumb.jpg?t=583.72&scale=1920x1080&v=high"
+    }
+  ]
+}

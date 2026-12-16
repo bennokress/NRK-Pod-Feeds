@@ -1,0 +1,53 @@
+{
+  "version": "1.2.0",
+  "title": "3500 fanger returnerer hjem",
+  "author": "NRK",
+  "podcastName": "Kveldsnytt",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "VIGNETT",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa23121526/a2b3a6a0-7.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 36,
+      "title": "Ukraina og Russland",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa23121526/a2b3a6a0-7.smil/thumb.jpg?t=62&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 144,
+      "title": "Sveio-drapet",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa23121526/a2b3a6a0-7.smil/thumb.jpg?t=170&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 253,
+      "title": "Minneapolis-skyting",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa23121526/a2b3a6a0-7.smil/thumb.jpg?t=279&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 335,
+      "title": "EM håndball",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa23121526/a2b3a6a0-7.smil/thumb.jpg?t=360&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 423,
+      "title": "Vektløfting",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa23121526/a2b3a6a0-7.smil/thumb.jpg?t=449&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 492,
+      "title": "Juletradisjoner",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa23121526/a2b3a6a0-7.smil/thumb.jpg?t=518&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 589,
+      "title": "Været Kveldsnytt",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa23121526/a2b3a6a0-7.smil/thumb.jpg?t=615&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 650,
+      "title": "AVSLUTT",
+      "img": "https://nrk-od-world-21.akamaized.net/open/ps/nnfa/nnfa23121526/a2b3a6a0-7.smil/thumb.jpg?t=671.55&scale=1920x1080&v=high"
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+{
+  "version": "1.2.0",
+  "title": "Tidobling av dataangrep",
+  "author": "NRK",
+  "podcastName": "Nyhetsmorgen",
+  "chapters": [
+    {
+      "startTime": 3,
+      "title": "Åpning 06:30",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=29&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 58,
+      "title": "Ti ganger så mange dataangrep",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=83&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 124,
+      "title": "Vil ha flyttenekt - får kritikk",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=149&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 304,
+      "title": "Siste nytt",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=329&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 419,
+      "title": "Presidentkandidat seiler opp i Frankrike",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=445&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 565,
+      "title": "Skattekortene kommer",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=591&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 827,
+      "title": "Frykter kutt for barn med autisme",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=852&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 956,
+      "title": "Overskrifter 06:45",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=982&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 994,
+      "title": "Semifinaleklare Norge møter Ungarn i EM",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=1019&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1099,
+      "title": "Årets ord",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=1125&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1209,
+      "title": "Mr row row",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=1235&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1489,
+      "title": "Gjør endringer i lærerstudiet",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=1514&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1710,
+      "title": "Julesteming med Live og Ronny - hør nå",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=1735&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1806,
+      "title": "Åpning 07:00",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=1832&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1868,
+      "title": "Tidobling av dataangrep",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=1894&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2156,
+      "title": "Israels nye regjering",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=2181&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2310,
+      "title": "Ny Israel-regjering jobber",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=2335&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2608,
+      "title": "Nye retningslinjer for behandling",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=2634&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2809,
+      "title": "Før Politisk kvarter om flyttenekt",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=2835&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2851,
+      "title": "Overskrifter 07:15",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=2877&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2896,
+      "title": "Støre på G20",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=2921&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3162,
+      "title": "Oppdatering på drapet i Sveio",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=3188&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3312,
+      "title": "Norge i håndball-EM",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=3337&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3566,
+      "title": "Tyrann: Leopold",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=3591&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3599,
+      "title": "Overskrifter 07:30",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=3625&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3633,
+      "title": "Ti ganger så mange dataangrep",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=3658&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3742,
+      "title": "Nye retningslinjer for behanding av utmattelse",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=3767&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3878,
+      "title": "Reaksjoner etter Putins påstand",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=3903&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3980,
+      "title": "Vil ha flyttenekt - får kritikk",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=4005&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4082,
+      "title": "Årets ord",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=4107&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4200,
+      "title": "Åpning 07:40",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=4226&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4213,
+      "title": "Spiser mer og mer fisk",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=4239&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5400,
+      "title": "NRK Nyheter 08:00",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=5426&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5582,
+      "title": "Åpning 08:03",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=5607&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5648,
+      "title": "Etterforskning i Serbia",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=5674&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5854,
+      "title": "Utmattelse retningslinjer",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=5880&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6048,
+      "title": "Kommentator om ME-retningslinjer",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=6073&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6287,
+      "title": "Overskrifter 08:15",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=6313&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6327,
+      "title": "Tidobling av dataangrep",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=6353&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6598,
+      "title": "Årets ord",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=6623&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6711,
+      "title": "Presidentkandidat seiler opp i Frankrike",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=6737&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6862,
+      "title": "Gjør endringer i lærerstudiet",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=6888&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7081,
+      "title": "Hør Ekko i NRK P2",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=7107&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7131,
+      "title": "Overskrifter 08:30",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=7156&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7179,
+      "title": "Vil ha flyttenekt - får kritikk",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=7205&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7360,
+      "title": "Eisenkots 7. Okt granskings kommisjon",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=7385&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7529,
+      "title": "Ny Israel-regjering",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=7555&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7801,
+      "title": "Oppdatering på drapet i Sveio",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=7827&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7984,
+      "title": "Vil gjere det lettare å stoppa narko",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=8009&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8170,
+      "title": "Overskrifter 08:45",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=8196&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8209,
+      "title": "Støre på G20",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=8234&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8477,
+      "title": "Anmeldelse Savio",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=8503&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8687,
+      "title": "Semifinaleklare Norge møter Ungarn i EM",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=8713&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8791,
+      "title": "Været i dag",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=8817&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8993,
+      "title": "Avslutning",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa05121526/6fee068d-5.smil/thumb.jpg?t=9004.28&scale=1920x1080&v=high"
+    }
+  ]
+}

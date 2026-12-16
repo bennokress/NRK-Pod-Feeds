@@ -1,0 +1,133 @@
+{
+  "version": "1.2.0",
+  "title": "Lokalpolitiker drept i Sveio",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen",
+  "chapters": [
+    {
+      "startTime": 11,
+      "title": "Dagsrevyen",
+      "img": "https://nrk-od-world-95.akamaized.net/open/ps/nnfa/nnfa19121526/1d67d1e8-11.smil/thumb.jpg?t=37&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 79,
+      "title": "Sveio drap",
+      "img": "https://nrk-od-world-95.akamaized.net/open/ps/nnfa/nnfa19121526/1d67d1e8-11.smil/thumb.jpg?t=105&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 190,
+      "title": "Direkte: Sveio",
+      "img": "https://nrk-od-world-95.akamaized.net/open/ps/nnfa/nnfa19121526/1d67d1e8-11.smil/thumb.jpg?t=215&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 304,
+      "title": "Partimåling",
+      "img": "https://nrk-od-world-95.akamaized.net/open/ps/nnfa/nnfa19121526/1d67d1e8-11.smil/thumb.jpg?t=330&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 458,
+      "title": "Gjest: Lars Nehru Sand",
+      "img": "https://nrk-od-world-95.akamaized.net/open/ps/nnfa/nnfa19121526/1d67d1e8-11.smil/thumb.jpg?t=484&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 585,
+      "title": "Nyhetsmeldinger",
+      "img": "https://nrk-od-world-95.akamaized.net/open/ps/nnfa/nnfa19121526/1d67d1e8-11.smil/thumb.jpg?t=610&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 716,
+      "title": "Datasentre skatt",
+      "img": "https://nrk-od-world-95.akamaized.net/open/ps/nnfa/nnfa19121526/1d67d1e8-11.smil/thumb.jpg?t=741&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 854,
+      "title": "Gjest: Torgeir Micaelsen",
+      "img": "https://nrk-od-world-95.akamaized.net/open/ps/nnfa/nnfa19121526/1d67d1e8-11.smil/thumb.jpg?t=879&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 993,
+      "title": "Dom vindkraft",
+      "img": "https://nrk-od-world-95.akamaized.net/open/ps/nnfa/nnfa19121526/1d67d1e8-11.smil/thumb.jpg?t=1019&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1113,
+      "title": "G20-møte",
+      "img": "https://nrk-od-world-95.akamaized.net/open/ps/nnfa/nnfa19121526/1d67d1e8-11.smil/thumb.jpg?t=1139&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1211,
+      "title": "Direkte: Miami",
+      "img": "https://nrk-od-world-95.akamaized.net/open/ps/nnfa/nnfa19121526/1d67d1e8-11.smil/thumb.jpg?t=1237&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1378,
+      "title": "Israel",
+      "img": "https://nrk-od-world-95.akamaized.net/open/ps/nnfa/nnfa19121526/1d67d1e8-11.smil/thumb.jpg?t=1403&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1465,
+      "title": "Direkte: Beirut",
+      "img": "https://nrk-od-world-95.akamaized.net/open/ps/nnfa/nnfa19121526/1d67d1e8-11.smil/thumb.jpg?t=1491&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1614,
+      "title": "KI i barneleker",
+      "img": "https://nrk-od-world-95.akamaized.net/open/ps/nnfa/nnfa19121526/1d67d1e8-11.smil/thumb.jpg?t=1639&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1731,
+      "title": "Årets ord",
+      "img": "https://nrk-od-world-95.akamaized.net/open/ps/nnfa/nnfa19121526/1d67d1e8-11.smil/thumb.jpg?t=1757&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1844,
+      "title": "Gjest: Mr RowRow",
+      "img": "https://nrk-od-world-95.akamaized.net/open/ps/nnfa/nnfa19121526/1d67d1e8-11.smil/thumb.jpg?t=1870&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1999,
+      "title": "Kines jul",
+      "img": "https://nrk-od-world-95.akamaized.net/open/ps/nnfa/nnfa19121526/1d67d1e8-11.smil/thumb.jpg?t=2024&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2114,
+      "title": "Sporten",
+      "img": "https://nrk-od-world-95.akamaized.net/open/ps/nnfa/nnfa19121526/1d67d1e8-11.smil/thumb.jpg?t=2139&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2121,
+      "title": "Tour of Norway",
+      "img": "https://nrk-od-world-95.akamaized.net/open/ps/nnfa/nnfa19121526/1d67d1e8-11.smil/thumb.jpg?t=2146&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2204,
+      "title": "IOC",
+      "img": "https://nrk-od-world-95.akamaized.net/open/ps/nnfa/nnfa19121526/1d67d1e8-11.smil/thumb.jpg?t=2229&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2231,
+      "title": "Glimt",
+      "img": "https://nrk-od-world-95.akamaized.net/open/ps/nnfa/nnfa19121526/1d67d1e8-11.smil/thumb.jpg?t=2257&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2272,
+      "title": "Friidrett skade",
+      "img": "https://nrk-od-world-95.akamaized.net/open/ps/nnfa/nnfa19121526/1d67d1e8-11.smil/thumb.jpg?t=2298&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2351,
+      "title": "Langrenn para",
+      "img": "https://nrk-od-world-95.akamaized.net/open/ps/nnfa/nnfa19121526/1d67d1e8-11.smil/thumb.jpg?t=2376&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2389,
+      "title": "Håndball",
+      "img": "https://nrk-od-world-95.akamaized.net/open/ps/nnfa/nnfa19121526/1d67d1e8-11.smil/thumb.jpg?t=2414&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2469,
+      "title": "Værmelding",
+      "img": "https://nrk-od-world-95.akamaized.net/open/ps/nnfa/nnfa19121526/1d67d1e8-11.smil/thumb.jpg?t=2495&scale=1920x1080&v=high"
+    }
+  ]
+}

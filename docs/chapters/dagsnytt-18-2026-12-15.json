@@ -1,0 +1,73 @@
+{
+  "version": "1.2.0",
+  "title": "Ny politisk meningsmåling",
+  "author": "NRK",
+  "podcastName": "Dagsnytt 18",
+  "chapters": [
+    {
+      "startTime": 2,
+      "title": "Dagsnytt atten",
+      "img": "https://nrk-od-world-57.akamaized.net/open/ps/nnfa/nnfa56121526/0f8d6af7-5.smil/thumb.jpg?t=27&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 46,
+      "title": "Ny partimåling",
+      "img": "https://nrk-od-world-57.akamaized.net/open/ps/nnfa/nnfa56121526/0f8d6af7-5.smil/thumb.jpg?t=71&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 464,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-57.akamaized.net/open/ps/nnfa/nnfa56121526/0f8d6af7-5.smil/thumb.jpg?t=490&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 476,
+      "title": "Strategi mot hatytringer",
+      "img": "https://nrk-od-world-57.akamaized.net/open/ps/nnfa/nnfa56121526/0f8d6af7-5.smil/thumb.jpg?t=501&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1180,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-57.akamaized.net/open/ps/nnfa/nnfa56121526/0f8d6af7-5.smil/thumb.jpg?t=1205&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1190,
+      "title": "Identifisering av drapsmann",
+      "img": "https://nrk-od-world-57.akamaized.net/open/ps/nnfa/nnfa56121526/0f8d6af7-5.smil/thumb.jpg?t=1216&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1705,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-57.akamaized.net/open/ps/nnfa/nnfa56121526/0f8d6af7-5.smil/thumb.jpg?t=1731&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1717,
+      "title": "Blodberedskap",
+      "img": "https://nrk-od-world-57.akamaized.net/open/ps/nnfa/nnfa56121526/0f8d6af7-5.smil/thumb.jpg?t=1742&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2635,
+      "title": "Gjeldsregistre",
+      "img": "https://nrk-od-world-57.akamaized.net/open/ps/nnfa/nnfa56121526/0f8d6af7-5.smil/thumb.jpg?t=2660&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3113,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-57.akamaized.net/open/ps/nnfa/nnfa56121526/0f8d6af7-5.smil/thumb.jpg?t=3139&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3124,
+      "title": "Universitetskutt",
+      "img": "https://nrk-od-world-57.akamaized.net/open/ps/nnfa/nnfa56121526/0f8d6af7-5.smil/thumb.jpg?t=3150&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3525,
+      "title": "AVSLUTNING",
+      "img": "https://nrk-od-world-57.akamaized.net/open/ps/nnfa/nnfa56121526/0f8d6af7-5.smil/thumb.jpg?t=3543.8&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3528,
+      "title": "SLUTTKJENNING",
+      "img": "https://nrk-od-world-57.akamaized.net/open/ps/nnfa/nnfa56121526/0f8d6af7-5.smil/thumb.jpg?t=3543.8&scale=1920x1080&v=high"
+    }
+  ]
+}
