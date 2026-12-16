@@ -1,0 +1,293 @@
+{
+  "version": "1.2.0",
+  "title": "Halvparten sparer barnetrygden i fond",
+  "author": "NRK",
+  "podcastName": "Nyhetsmorgen",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Åpning 06:30",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 103,
+      "title": "Halvparten sparer barnetrygden",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=128&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 222,
+      "title": "Desemberbarn kan få barnehageplass",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=247&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 437,
+      "title": "Siste nytt",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=462&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 538,
+      "title": "Nvidia-aksjen og nye sidesprang",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=563&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 724,
+      "title": "Første Netflix-serie fra Pakistan",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=750&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 905,
+      "title": "Overskrifter 06:45",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=930&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 964,
+      "title": "Norges motstander i EM-semien klar i kveld",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=989&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1074,
+      "title": "Trump om Ukraina-fred",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=1099&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1197,
+      "title": "Vinter i Ukraina",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=1223&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1533,
+      "title": "Musikk for bedre helse",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=1558&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1770,
+      "title": "Trailer: Søsterklokkene",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=1795&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1800,
+      "title": "Åpning 07:00",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=1826&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1878,
+      "title": "Halvparten sparer barnetrygden",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=1903&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2130,
+      "title": "Barnetrygd og ulikhet",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=2155&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2389,
+      "title": "KI driver datahackingen",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=2415&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2570,
+      "title": "Benådet i Venezuela",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=2595&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2818,
+      "title": "Overskrifter 07:15",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=2844&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2852,
+      "title": "Ny lov skal hindre oppkjøp fra fremmede",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=2878&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2995,
+      "title": "Villrein og verdensarv",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=3020&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3279,
+      "title": "Før Politisk kvarter",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=3305&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3327,
+      "title": "Flere skades i trafikken",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=3352&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3570,
+      "title": "Historier fra virkeligheten: I feil familie",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=3595&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3601,
+      "title": "Overskrifter 07:30",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=3626&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3638,
+      "title": "Halvparten sparer barnetrygden",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=3663&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3772,
+      "title": "KI gjør dataangrep lettere",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=3797&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3878,
+      "title": "Ny lov skal hindre oppkjøp fra fremmede",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=3903&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3975,
+      "title": "Trump om Ukraina-fred",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=4000&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4056,
+      "title": "Villrein kan bli verdensarv",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=4081&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4078,
+      "title": "Desemberbarn kan få barnehageplass",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=4104&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4201,
+      "title": "Åpning 07:40",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=4227&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4214,
+      "title": "Drapet i Sveio",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=4240&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4446,
+      "title": "Topper 07:44",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=4472&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5401,
+      "title": "NRK Nyheter 08:00",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=5426&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5580,
+      "title": "Åpning 08:03",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=5606&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5663,
+      "title": "KI driver datahackingen",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=5689&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5842,
+      "title": "Desemberbarn kan få barnehageplass",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=5867&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5976,
+      "title": "Sør-Afrika og G20",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=6002&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6173,
+      "title": "Overskrifter 08:15",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=6199&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6221,
+      "title": "Buffetts megaarv – hva kan vi lære?",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=6246&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6515,
+      "title": "Første Netflix-serie fra Pakistan",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=6540&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6702,
+      "title": "Pakistansk drama",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=6728&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6951,
+      "title": "Anmeldelse: Avengers – Doomsday",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=6977&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7162,
+      "title": "Hør Ekko i NRK P2",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=7188&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7194,
+      "title": "Overskrifter 08:30",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=7220&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7236,
+      "title": "Halvparten sparer barnetrygden",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=7262&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7373,
+      "title": "Dyrtid og barnetrygd",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=7398&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7535,
+      "title": "Glatte veier og trafikkuhell på Østlandet",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=7560&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7703,
+      "title": "Ny lov skal hindre oppkjøp fra fremmede",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=7729&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7821,
+      "title": "Trump om Ukraina-fred",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=7846&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7936,
+      "title": "Villrein og verdensarv (R)",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=7962&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8131,
+      "title": "Overskrifter 08:45",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=8156&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8158,
+      "title": "Siste frist for julepakker",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=8184&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8395,
+      "title": "Slutten for Vedum?",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=8420&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8601,
+      "title": "Harry Potter-verdenspremiere",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=8627&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8868,
+      "title": "Været i dag",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=8894&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8989,
+      "title": "Avslutning",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa05121626/1139e016-6.smil/thumb.jpg?t=9004.24&scale=1920x1080&v=high"
+    }
+  ]
+}
