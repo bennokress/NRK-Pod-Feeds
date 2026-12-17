@@ -1,0 +1,143 @@
+{
+  "version": "1.2.0",
+  "title": "En person alvorlig brannskadd",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen",
+  "chapters": [
+    {
+      "startTime": 8,
+      "title": "Dagsrevyen",
+      "img": "https://nrk-od-world-19.akamaized.net/open/ps/nnfa/nnfa19121626/0093610d-5.smil/thumb.jpg?t=33&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 63,
+      "title": "Vannlekasje Oslo",
+      "img": "https://nrk-od-world-19.akamaized.net/open/ps/nnfa/nnfa19121626/0093610d-5.smil/thumb.jpg?t=89&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 173,
+      "title": "Direkte Oslo",
+      "img": "https://nrk-od-world-19.akamaized.net/open/ps/nnfa/nnfa19121626/0093610d-5.smil/thumb.jpg?t=198&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 391,
+      "title": "Hermstad om kreften",
+      "img": "https://nrk-od-world-19.akamaized.net/open/ps/nnfa/nnfa19121626/0093610d-5.smil/thumb.jpg?t=416&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 594,
+      "title": "Drapet i Sveio",
+      "img": "https://nrk-od-world-19.akamaized.net/open/ps/nnfa/nnfa19121626/0093610d-5.smil/thumb.jpg?t=620&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 728,
+      "title": "Nyhetsmeldinger",
+      "img": "https://nrk-od-world-19.akamaized.net/open/ps/nnfa/nnfa19121626/0093610d-5.smil/thumb.jpg?t=754&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 825,
+      "title": "Glatte veier",
+      "img": "https://nrk-od-world-19.akamaized.net/open/ps/nnfa/nnfa19121626/0093610d-5.smil/thumb.jpg?t=851&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 897,
+      "title": "Krigen i Ukraina",
+      "img": "https://nrk-od-world-19.akamaized.net/open/ps/nnfa/nnfa19121626/0093610d-5.smil/thumb.jpg?t=922&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 992,
+      "title": "Direkte: Brussel",
+      "img": "https://nrk-od-world-19.akamaized.net/open/ps/nnfa/nnfa19121626/0093610d-5.smil/thumb.jpg?t=1017&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1106,
+      "title": "Barnehageplass",
+      "img": "https://nrk-od-world-19.akamaized.net/open/ps/nnfa/nnfa19121626/0093610d-5.smil/thumb.jpg?t=1131&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1215,
+      "title": "Antibiotikaresistente bakterier",
+      "img": "https://nrk-od-world-19.akamaized.net/open/ps/nnfa/nnfa19121626/0093610d-5.smil/thumb.jpg?t=1240&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1323,
+      "title": "Gfx",
+      "img": "https://nrk-od-world-19.akamaized.net/open/ps/nnfa/nnfa19121626/0093610d-5.smil/thumb.jpg?t=1348&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1340,
+      "title": "Biler",
+      "img": "https://nrk-od-world-19.akamaized.net/open/ps/nnfa/nnfa19121626/0093610d-5.smil/thumb.jpg?t=1365&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1360,
+      "title": "Gjest: Biljournalist",
+      "img": "https://nrk-od-world-19.akamaized.net/open/ps/nnfa/nnfa19121626/0093610d-5.smil/thumb.jpg?t=1385&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1523,
+      "title": "Utenriksnyheter",
+      "img": "https://nrk-od-world-19.akamaized.net/open/ps/nnfa/nnfa19121626/0093610d-5.smil/thumb.jpg?t=1549&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1647,
+      "title": "Kongen før jul",
+      "img": "https://nrk-od-world-19.akamaized.net/open/ps/nnfa/nnfa19121626/0093610d-5.smil/thumb.jpg?t=1672&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1733,
+      "title": "Dunesday",
+      "img": "https://nrk-od-world-19.akamaized.net/open/ps/nnfa/nnfa19121626/0093610d-5.smil/thumb.jpg?t=1759&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1850,
+      "title": "Gjest: Hobbelstad",
+      "img": "https://nrk-od-world-19.akamaized.net/open/ps/nnfa/nnfa19121626/0093610d-5.smil/thumb.jpg?t=1876&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1979,
+      "title": "Mye hummer",
+      "img": "https://nrk-od-world-19.akamaized.net/open/ps/nnfa/nnfa19121626/0093610d-5.smil/thumb.jpg?t=2005&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2085,
+      "title": "Posten",
+      "img": "https://nrk-od-world-19.akamaized.net/open/ps/nnfa/nnfa19121626/0093610d-5.smil/thumb.jpg?t=2111&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2158,
+      "title": "Sporten",
+      "img": "https://nrk-od-world-19.akamaized.net/open/ps/nnfa/nnfa19121626/0093610d-5.smil/thumb.jpg?t=2184&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2162,
+      "title": "Vold mot supporter",
+      "img": "https://nrk-od-world-19.akamaized.net/open/ps/nnfa/nnfa19121626/0093610d-5.smil/thumb.jpg?t=2188&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2296,
+      "title": "Håndball EM",
+      "img": "https://nrk-od-world-19.akamaized.net/open/ps/nnfa/nnfa19121626/0093610d-5.smil/thumb.jpg?t=2322&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2322,
+      "title": "VM fotball",
+      "img": "https://nrk-od-world-19.akamaized.net/open/ps/nnfa/nnfa19121626/0093610d-5.smil/thumb.jpg?t=2347&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2342,
+      "title": "Reitan PK",
+      "img": "https://nrk-od-world-19.akamaized.net/open/ps/nnfa/nnfa19121626/0093610d-5.smil/thumb.jpg?t=2368&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2417,
+      "title": "Alpint",
+      "img": "https://nrk-od-world-19.akamaized.net/open/ps/nnfa/nnfa19121626/0093610d-5.smil/thumb.jpg?t=2442&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2495,
+      "title": "Værmelding",
+      "img": "https://nrk-od-world-19.akamaized.net/open/ps/nnfa/nnfa19121626/0093610d-5.smil/thumb.jpg?t=2520&scale=1920x1080&v=high"
+    }
+  ]
+}
