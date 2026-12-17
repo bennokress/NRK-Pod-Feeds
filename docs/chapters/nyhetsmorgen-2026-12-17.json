@@ -1,0 +1,273 @@
+{
+  "version": "1.2.0",
+  "title": "Renteavgjørelse fra Norges Bank i dag",
+  "author": "NRK",
+  "podcastName": "Nyhetsmorgen",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Åpning 06:30",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 65,
+      "title": "Ukraina nærmere EU-medlemskap",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=91&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 192,
+      "title": "Uenige om renten neste år",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=217&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 306,
+      "title": "Siste nytt",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=331&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 514,
+      "title": "Lekkasjar på fjernvarmeanlegg i Oslo",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=539&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 712,
+      "title": "Frp-bølge over Nord-Norge",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=737&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 969,
+      "title": "Overskrifter 06:45",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=995&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1041,
+      "title": "Noregs dyraste rettssak?",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=1066&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1279,
+      "title": "Milliardbot til Google",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=1305&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1447,
+      "title": "Kongsvinger mot HamKam i kvalifisering",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=1472&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1609,
+      "title": "Gøran fekk fettsjokk",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=1634&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1818,
+      "title": "Åpning 07:00",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=1844&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1886,
+      "title": "Trump-veto mot Epstein-dokumenter",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=1911&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2363,
+      "title": "Uenige om renten neste år",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=2388&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2538,
+      "title": "– Norges bank har fått inflasjonsangst",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=2564&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2816,
+      "title": "Overskrifter 07:15",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=2842&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2862,
+      "title": "EU-toppmøtet oppsummert",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=2888&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3107,
+      "title": "Støre gjest i Politisk kvarter",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=3132&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3162,
+      "title": "Organdonasjon Tyskland",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=3187&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3395,
+      "title": "Stiftelsen Organdonasjon",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=3421&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3599,
+      "title": "Overskrifter 07:30",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=3625&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3628,
+      "title": "Trump legger ned Epstein-veto",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=3654&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3755,
+      "title": "Videre EU-forhandlinger med Ukraina",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=3781&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3831,
+      "title": "Ikke enighet om lån til Ukraina",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=3856&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3879,
+      "title": "Uenige om renten neste år",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=3905&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3988,
+      "title": "Organdonasjon Tyskland",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=4014&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4097,
+      "title": "Gøran fekk feittsjokk",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=4123&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4200,
+      "title": "Åpning 07:40",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=4225&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4224,
+      "title": "Vil legge ned tre av fire kjøkken",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=4250&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4490,
+      "title": "Topper 07:44",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=4516&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5400,
+      "title": "NRK Nyheter 08:00",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=5426&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5581,
+      "title": "Åpning 08:03",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=5606&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5654,
+      "title": "Støres halvår oppsummert",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=5680&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5910,
+      "title": "Trump-veto mot Epstein-dokumenter",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=5936&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6118,
+      "title": "Lønnsforskjeller mellom kvinner og menn",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=6144&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6403,
+      "title": "Overskrifter 08:15",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=6429&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6443,
+      "title": "Ukraina nærmere EU-medlemskap",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=6468&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6570,
+      "title": "Vinter i Ukraina",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=6595&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6903,
+      "title": "Ny lov om skulegudsteneste",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=6928&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7072,
+      "title": "Utfart på Tromsø lufthavn",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=7098&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7348,
+      "title": "Hør Ekko i NRK P2",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=7373&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7416,
+      "title": "Overskrifter 08:30",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=7441&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7450,
+      "title": "Trump-veto mot Epstein-dokumenter",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=7476&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7687,
+      "title": "Støre om rødgrønt samarbeid",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=7712&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7907,
+      "title": "Uenige om renten neste år",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=7932&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8023,
+      "title": "Strukturene bak lønnsforskjeller",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=8049&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8275,
+      "title": "Overskrifter 08:45",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=8301&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8318,
+      "title": "Organdonasjon i Tyskland",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=8344&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8427,
+      "title": "Stiftelsen organdonasjon",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=8452&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8474,
+      "title": "Årets beste barnebøker",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=8499&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8725,
+      "title": "Gøran fekk fettsjokk",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=8750&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8919,
+      "title": "Været i dag",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=8945&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8992,
+      "title": "Avslutning",
+      "img": "https://nrk-od-world-04.akamaized.net/open/ps/nnfa/nnfa05121726/29e38a03-5.smil/thumb.jpg?t=9003.28&scale=1920x1080&v=high"
+    }
+  ]
+}
