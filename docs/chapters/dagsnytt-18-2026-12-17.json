@@ -1,0 +1,78 @@
+{
+  "version": "1.2.0",
+  "title": "Støre vil bli størst",
+  "author": "NRK",
+  "podcastName": "Dagsnytt 18",
+  "chapters": [
+    {
+      "startTime": 2,
+      "title": "Dagsnytt atten",
+      "img": "https://nrk-od-world-06.akamaized.net/open/ps/nnfa/nnfa56121726/7f8331d1-5.smil/thumb.jpg?t=28&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 68,
+      "title": "Støres oppsummering",
+      "img": "https://nrk-od-world-06.akamaized.net/open/ps/nnfa/nnfa56121726/7f8331d1-5.smil/thumb.jpg?t=93&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 855,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-06.akamaized.net/open/ps/nnfa/nnfa56121726/7f8331d1-5.smil/thumb.jpg?t=881&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 865,
+      "title": "Uendret styringsrente",
+      "img": "https://nrk-od-world-06.akamaized.net/open/ps/nnfa/nnfa56121726/7f8331d1-5.smil/thumb.jpg?t=891&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1335,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-06.akamaized.net/open/ps/nnfa/nnfa56121726/7f8331d1-5.smil/thumb.jpg?t=1360&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1345,
+      "title": "Ekornjakt",
+      "img": "https://nrk-od-world-06.akamaized.net/open/ps/nnfa/nnfa56121726/7f8331d1-5.smil/thumb.jpg?t=1371&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1999,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-06.akamaized.net/open/ps/nnfa/nnfa56121726/7f8331d1-5.smil/thumb.jpg?t=2024&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2009,
+      "title": "Fjernvarmeulykkene i Oslo",
+      "img": "https://nrk-od-world-06.akamaized.net/open/ps/nnfa/nnfa56121726/7f8331d1-5.smil/thumb.jpg?t=2035&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2254,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-06.akamaized.net/open/ps/nnfa/nnfa56121726/7f8331d1-5.smil/thumb.jpg?t=2279&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2264,
+      "title": "Vil endre bostøtteordning",
+      "img": "https://nrk-od-world-06.akamaized.net/open/ps/nnfa/nnfa56121726/7f8331d1-5.smil/thumb.jpg?t=2290&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2729,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-06.akamaized.net/open/ps/nnfa/nnfa56121726/7f8331d1-5.smil/thumb.jpg?t=2755&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2737,
+      "title": "Trumps Epstein-veto",
+      "img": "https://nrk-od-world-06.akamaized.net/open/ps/nnfa/nnfa56121726/7f8331d1-5.smil/thumb.jpg?t=2763&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3519,
+      "title": "AVSLUTNING",
+      "img": "https://nrk-od-world-06.akamaized.net/open/ps/nnfa/nnfa56121726/7f8331d1-5.smil/thumb.jpg?t=3543.12&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3529,
+      "title": "SLUTTKJENNING",
+      "img": "https://nrk-od-world-06.akamaized.net/open/ps/nnfa/nnfa56121726/7f8331d1-5.smil/thumb.jpg?t=3543.12&scale=1920x1080&v=high"
+    }
+  ]
+}

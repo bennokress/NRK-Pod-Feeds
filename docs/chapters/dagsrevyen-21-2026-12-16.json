@@ -1,0 +1,48 @@
+{
+  "version": "1.2.0",
+  "title": "Innrømmer drapet",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen 21",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Dagsrevyen 21",
+      "img": "https://nrk-od-world-82.akamaized.net/open/ps/nnfa/nnfa21121626/9fcd1e25-7.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 27,
+      "title": "Sveio-drapet",
+      "img": "https://nrk-od-world-82.akamaized.net/open/ps/nnfa/nnfa21121626/9fcd1e25-7.smil/thumb.jpg?t=53&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 106,
+      "title": "Eksplosjon vannledning",
+      "img": "https://nrk-od-world-82.akamaized.net/open/ps/nnfa/nnfa21121626/9fcd1e25-7.smil/thumb.jpg?t=131&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 190,
+      "title": "Guterres",
+      "img": "https://nrk-od-world-82.akamaized.net/open/ps/nnfa/nnfa21121626/9fcd1e25-7.smil/thumb.jpg?t=216&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 262,
+      "title": "Nyhetsmeldinger",
+      "img": "https://nrk-od-world-82.akamaized.net/open/ps/nnfa/nnfa21121626/9fcd1e25-7.smil/thumb.jpg?t=287&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 360,
+      "title": "Hermstad",
+      "img": "https://nrk-od-world-82.akamaized.net/open/ps/nnfa/nnfa21121626/9fcd1e25-7.smil/thumb.jpg?t=385&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 426,
+      "title": "Håndball EM",
+      "img": "https://nrk-od-world-82.akamaized.net/open/ps/nnfa/nnfa21121626/9fcd1e25-7.smil/thumb.jpg?t=451&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 471,
+      "title": "Værmelding",
+      "img": "https://nrk-od-world-82.akamaized.net/open/ps/nnfa/nnfa21121626/9fcd1e25-7.smil/thumb.jpg?t=496&scale=1920x1080&v=high"
+    }
+  ]
+}
