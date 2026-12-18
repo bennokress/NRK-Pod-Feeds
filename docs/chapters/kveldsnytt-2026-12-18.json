@@ -1,0 +1,63 @@
+{
+  "version": "1.2.0",
+  "title": "Fomling ga fransk EM-finale",
+  "author": "NRK",
+  "podcastName": "Kveldsnytt",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "VIGNETT",
+      "img": "https://nrk-od-world-93.akamaized.net/open/ps/nnfa/nnfa23121826/244fdd94-8.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 36,
+      "title": "Vedum går av",
+      "img": "https://nrk-od-world-93.akamaized.net/open/ps/nnfa/nnfa23121826/244fdd94-8.smil/thumb.jpg?t=62&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 162,
+      "title": "Ulykke E39",
+      "img": "https://nrk-od-world-93.akamaized.net/open/ps/nnfa/nnfa23121826/244fdd94-8.smil/thumb.jpg?t=187&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 182,
+      "title": "Deepwater-rapport",
+      "img": "https://nrk-od-world-93.akamaized.net/open/ps/nnfa/nnfa23121826/244fdd94-8.smil/thumb.jpg?t=207&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 296,
+      "title": "Etikkrådet",
+      "img": "https://nrk-od-world-93.akamaized.net/open/ps/nnfa/nnfa23121826/244fdd94-8.smil/thumb.jpg?t=322&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 329,
+      "title": "Unifil",
+      "img": "https://nrk-od-world-93.akamaized.net/open/ps/nnfa/nnfa23121826/244fdd94-8.smil/thumb.jpg?t=355&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 362,
+      "title": "Elbilsalget",
+      "img": "https://nrk-od-world-93.akamaized.net/open/ps/nnfa/nnfa23121826/244fdd94-8.smil/thumb.jpg?t=387&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 468,
+      "title": "Norge - Frankrike",
+      "img": "https://nrk-od-world-93.akamaized.net/open/ps/nnfa/nnfa23121826/244fdd94-8.smil/thumb.jpg?t=494&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 602,
+      "title": "Speedwaytalent",
+      "img": "https://nrk-od-world-93.akamaized.net/open/ps/nnfa/nnfa23121826/244fdd94-8.smil/thumb.jpg?t=627&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 687,
+      "title": "Været Kveldsnytt",
+      "img": "https://nrk-od-world-93.akamaized.net/open/ps/nnfa/nnfa23121826/244fdd94-8.smil/thumb.jpg?t=712&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 748,
+      "title": "AVSLUTT",
+      "img": "https://nrk-od-world-93.akamaized.net/open/ps/nnfa/nnfa23121826/244fdd94-8.smil/thumb.jpg?t=768.55&scale=1920x1080&v=high"
+    }
+  ]
+}
