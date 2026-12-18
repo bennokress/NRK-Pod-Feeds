@@ -1,0 +1,93 @@
+{
+  "version": "1.2.0",
+  "title": "Vedum gir seg som partileder",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen",
+  "chapters": [
+    {
+      "startTime": 10,
+      "title": "Dagsrevyen",
+      "img": "https://nrk-od-world-68.akamaized.net/open/ps/nnfa/nnfa19121826/921ce5bf-5.smil/thumb.jpg?t=36&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 47,
+      "title": "Gjest: Trygve Slagsvold Vedum",
+      "img": "https://nrk-od-world-68.akamaized.net/open/ps/nnfa/nnfa19121826/921ce5bf-5.smil/thumb.jpg?t=72&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 131,
+      "title": "Senterpartiet",
+      "img": "https://nrk-od-world-68.akamaized.net/open/ps/nnfa/nnfa19121826/921ce5bf-5.smil/thumb.jpg?t=156&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 258,
+      "title": "Gjest: Trygve Slagsvold Vedum",
+      "img": "https://nrk-od-world-68.akamaized.net/open/ps/nnfa/nnfa19121826/921ce5bf-5.smil/thumb.jpg?t=283&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 469,
+      "title": "Senterpartiet",
+      "img": "https://nrk-od-world-68.akamaized.net/open/ps/nnfa/nnfa19121826/921ce5bf-5.smil/thumb.jpg?t=494&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 538,
+      "title": "Gjest: Trygve Slagsvold Vedum",
+      "img": "https://nrk-od-world-68.akamaized.net/open/ps/nnfa/nnfa19121826/921ce5bf-5.smil/thumb.jpg?t=563&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 655,
+      "title": "Direkte: Trondheim",
+      "img": "https://nrk-od-world-68.akamaized.net/open/ps/nnfa/nnfa19121826/921ce5bf-5.smil/thumb.jpg?t=680&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 854,
+      "title": "Skjønnhetsindustrien",
+      "img": "https://nrk-od-world-68.akamaized.net/open/ps/nnfa/nnfa19121826/921ce5bf-5.smil/thumb.jpg?t=880&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 997,
+      "title": "Nyhetsmeldinger",
+      "img": "https://nrk-od-world-68.akamaized.net/open/ps/nnfa/nnfa19121826/921ce5bf-5.smil/thumb.jpg?t=1023&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1054,
+      "title": "Mette Marit",
+      "img": "https://nrk-od-world-68.akamaized.net/open/ps/nnfa/nnfa19121826/921ce5bf-5.smil/thumb.jpg?t=1079&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1092,
+      "title": "Undersøkelse monarkiet",
+      "img": "https://nrk-od-world-68.akamaized.net/open/ps/nnfa/nnfa19121826/921ce5bf-5.smil/thumb.jpg?t=1118&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1246,
+      "title": "Juleutfart",
+      "img": "https://nrk-od-world-68.akamaized.net/open/ps/nnfa/nnfa19121826/921ce5bf-5.smil/thumb.jpg?t=1272&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1393,
+      "title": "Sporten",
+      "img": "https://nrk-od-world-68.akamaized.net/open/ps/nnfa/nnfa19121826/921ce5bf-5.smil/thumb.jpg?t=1418&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1400,
+      "title": "Før Norge - Frankrike",
+      "img": "https://nrk-od-world-68.akamaized.net/open/ps/nnfa/nnfa19121826/921ce5bf-5.smil/thumb.jpg?t=1426&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1493,
+      "title": "Super-G",
+      "img": "https://nrk-od-world-68.akamaized.net/open/ps/nnfa/nnfa19121826/921ce5bf-5.smil/thumb.jpg?t=1518&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1518,
+      "title": "Alpint",
+      "img": "https://nrk-od-world-68.akamaized.net/open/ps/nnfa/nnfa19121826/921ce5bf-5.smil/thumb.jpg?t=1544&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1576,
+      "title": "Værmelding",
+      "img": "https://nrk-od-world-68.akamaized.net/open/ps/nnfa/nnfa19121826/921ce5bf-5.smil/thumb.jpg?t=1601&scale=1920x1080&v=high"
+    }
+  ]
+}
