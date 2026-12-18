@@ -1,0 +1,63 @@
+{
+  "version": "1.2.0",
+  "title": "Vil legge ned Overhuset",
+  "author": "NRK",
+  "podcastName": "Kveldsnytt",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "VIGNETT",
+      "img": "https://nrk-od-world-69.akamaized.net/open/ps/nnfa/nnfa23121726/fe7cdbe7-7.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 39,
+      "title": "Trump-veto",
+      "img": "https://nrk-od-world-69.akamaized.net/open/ps/nnfa/nnfa23121726/fe7cdbe7-7.smil/thumb.jpg?t=64&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 138,
+      "title": "Frp-bølge Nord-Norge",
+      "img": "https://nrk-od-world-69.akamaized.net/open/ps/nnfa/nnfa23121726/fe7cdbe7-7.smil/thumb.jpg?t=164&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 253,
+      "title": "Direkte:",
+      "img": "https://nrk-od-world-69.akamaized.net/open/ps/nnfa/nnfa23121726/fe7cdbe7-7.smil/thumb.jpg?t=279&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 375,
+      "title": "Gent-Brann",
+      "img": "https://nrk-od-world-69.akamaized.net/open/ps/nnfa/nnfa23121726/fe7cdbe7-7.smil/thumb.jpg?t=401&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 447,
+      "title": "Alpin-VM",
+      "img": "https://nrk-od-world-69.akamaized.net/open/ps/nnfa/nnfa23121726/fe7cdbe7-7.smil/thumb.jpg?t=472&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 553,
+      "title": "Stjernesund",
+      "img": "https://nrk-od-world-69.akamaized.net/open/ps/nnfa/nnfa23121726/fe7cdbe7-7.smil/thumb.jpg?t=579&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 599,
+      "title": "KIL-HamKam",
+      "img": "https://nrk-od-world-69.akamaized.net/open/ps/nnfa/nnfa23121726/fe7cdbe7-7.smil/thumb.jpg?t=625&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 687,
+      "title": "Mulig gasslekkasje",
+      "img": "https://nrk-od-world-69.akamaized.net/open/ps/nnfa/nnfa23121726/fe7cdbe7-7.smil/thumb.jpg?t=712&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 714,
+      "title": "Været Kveldsnytt",
+      "img": "https://nrk-od-world-69.akamaized.net/open/ps/nnfa/nnfa23121726/fe7cdbe7-7.smil/thumb.jpg?t=740&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 774,
+      "title": "AVSLUTT",
+      "img": "https://nrk-od-world-69.akamaized.net/open/ps/nnfa/nnfa23121726/fe7cdbe7-7.smil/thumb.jpg?t=792.52&scale=1920x1080&v=high"
+    }
+  ]
+}
