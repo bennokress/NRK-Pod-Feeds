@@ -1,0 +1,108 @@
+{
+  "version": "1.2.0",
+  "title": "Stor redningsaksjon ved tursti",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Dagsrevyen",
+      "img": "https://nrk-od-world-23.akamaized.net/open/ps/nnfa/nnfa20121926/f602a7c3-8.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 80,
+      "title": "Direkte",
+      "img": "https://nrk-od-world-23.akamaized.net/open/ps/nnfa/nnfa20121926/f602a7c3-8.smil/thumb.jpg?t=105&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 165,
+      "title": "Tromsø",
+      "img": "https://nrk-od-world-23.akamaized.net/open/ps/nnfa/nnfa20121926/f602a7c3-8.smil/thumb.jpg?t=190&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 285,
+      "title": "MELDING",
+      "img": "https://nrk-od-world-23.akamaized.net/open/ps/nnfa/nnfa20121926/f602a7c3-8.smil/thumb.jpg?t=311&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 328,
+      "title": "Nerdrum siktet",
+      "img": "https://nrk-od-world-23.akamaized.net/open/ps/nnfa/nnfa20121926/f602a7c3-8.smil/thumb.jpg?t=354&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 418,
+      "title": "Senterpartiet",
+      "img": "https://nrk-od-world-23.akamaized.net/open/ps/nnfa/nnfa20121926/f602a7c3-8.smil/thumb.jpg?t=443&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 535,
+      "title": "Kunstig intelligens",
+      "img": "https://nrk-od-world-23.akamaized.net/open/ps/nnfa/nnfa20121926/f602a7c3-8.smil/thumb.jpg?t=560&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 798,
+      "title": "Israel",
+      "img": "https://nrk-od-world-23.akamaized.net/open/ps/nnfa/nnfa20121926/f602a7c3-8.smil/thumb.jpg?t=824&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 818,
+      "title": "Direkte: Istanbul",
+      "img": "https://nrk-od-world-23.akamaized.net/open/ps/nnfa/nnfa20121926/f602a7c3-8.smil/thumb.jpg?t=844&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 918,
+      "title": "Kultur i julegave",
+      "img": "https://nrk-od-world-23.akamaized.net/open/ps/nnfa/nnfa20121926/f602a7c3-8.smil/thumb.jpg?t=943&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1068,
+      "title": "Hegnar Jr.",
+      "img": "https://nrk-od-world-23.akamaized.net/open/ps/nnfa/nnfa20121926/f602a7c3-8.smil/thumb.jpg?t=1094&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1383,
+      "title": "Sølvguttene",
+      "img": "https://nrk-od-world-23.akamaized.net/open/ps/nnfa/nnfa20121926/f602a7c3-8.smil/thumb.jpg?t=1409&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1822,
+      "title": "Håvard Handeland",
+      "img": "https://nrk-od-world-23.akamaized.net/open/ps/nnfa/nnfa20121926/f602a7c3-8.smil/thumb.jpg?t=1847&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2216,
+      "title": "Direkte",
+      "img": "https://nrk-od-world-23.akamaized.net/open/ps/nnfa/nnfa20121926/f602a7c3-8.smil/thumb.jpg?t=2241&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2311,
+      "title": "Sporten",
+      "img": "https://nrk-od-world-23.akamaized.net/open/ps/nnfa/nnfa20121926/f602a7c3-8.smil/thumb.jpg?t=2337&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2321,
+      "title": "City . Hull",
+      "img": "https://nrk-od-world-23.akamaized.net/open/ps/nnfa/nnfa20121926/f602a7c3-8.smil/thumb.jpg?t=2346&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2383,
+      "title": "Fotball",
+      "img": "https://nrk-od-world-23.akamaized.net/open/ps/nnfa/nnfa20121926/f602a7c3-8.smil/thumb.jpg?t=2409&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2522,
+      "title": "Hopp",
+      "img": "https://nrk-od-world-23.akamaized.net/open/ps/nnfa/nnfa20121926/f602a7c3-8.smil/thumb.jpg?t=2548&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2544,
+      "title": "Før bronsefinale",
+      "img": "https://nrk-od-world-23.akamaized.net/open/ps/nnfa/nnfa20121926/f602a7c3-8.smil/thumb.jpg?t=2569&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2630,
+      "title": "Værmelding",
+      "img": "https://nrk-od-world-23.akamaized.net/open/ps/nnfa/nnfa20121926/f602a7c3-8.smil/thumb.jpg?t=2655&scale=1920x1080&v=high"
+    }
+  ]
+}
