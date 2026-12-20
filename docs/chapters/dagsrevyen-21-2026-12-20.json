@@ -1,0 +1,53 @@
+{
+  "version": "1.2.0",
+  "title": "Siste innspurt i julehandelen",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen 21",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Dagsrevyen 21",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa21122026/c6503dcb-7.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 31,
+      "title": "Støtter Hizbollah",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa21122026/c6503dcb-7.smil/thumb.jpg?t=57&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 158,
+      "title": "Dykkerulykke Rissa",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa21122026/c6503dcb-7.smil/thumb.jpg?t=184&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 200,
+      "title": "Julehandel",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa21122026/c6503dcb-7.smil/thumb.jpg?t=225&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 305,
+      "title": "Håndball-protest",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa21122026/c6503dcb-7.smil/thumb.jpg?t=331&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 331,
+      "title": "Direkte:",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa21122026/c6503dcb-7.smil/thumb.jpg?t=357&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 433,
+      "title": "Uvær",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa21122026/c6503dcb-7.smil/thumb.jpg?t=459&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 475,
+      "title": "Været",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa21122026/c6503dcb-7.smil/thumb.jpg?t=500&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 527,
+      "title": "AVSLUTT",
+      "img": "https://nrk-od-world-79.akamaized.net/open/ps/nnfa/nnfa21122026/c6503dcb-7.smil/thumb.jpg?t=546.55&scale=1920x1080&v=high"
+    }
+  ]
+}
