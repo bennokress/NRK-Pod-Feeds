@@ -1,0 +1,128 @@
+{
+  "version": "1.2.0",
+  "title": "Han har ødelagt meg",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen",
+  "chapters": [
+    {
+      "startTime": 11,
+      "title": "Dagsrevyen",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa19122126/91c610ff-5.smil/thumb.jpg?t=36&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 64,
+      "title": "Kommunedirektører",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa19122126/91c610ff-5.smil/thumb.jpg?t=89&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 212,
+      "title": "Gjest",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa19122126/91c610ff-5.smil/thumb.jpg?t=237&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 345,
+      "title": "Børs",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa19122126/91c610ff-5.smil/thumb.jpg?t=371&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 464,
+      "title": "Nyhetsmeldinger",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa19122126/91c610ff-5.smil/thumb.jpg?t=489&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 520,
+      "title": "Storbritannia",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa19122126/91c610ff-5.smil/thumb.jpg?t=546&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 607,
+      "title": "Gaza",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa19122126/91c610ff-5.smil/thumb.jpg?t=633&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 726,
+      "title": "Israel og Norge",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa19122126/91c610ff-5.smil/thumb.jpg?t=752&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 963,
+      "title": "Israel om Norge",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa19122126/91c610ff-5.smil/thumb.jpg?t=989&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1004,
+      "title": "Kongefamilien",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa19122126/91c610ff-5.smil/thumb.jpg?t=1029&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1157,
+      "title": "Gjest",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa19122126/91c610ff-5.smil/thumb.jpg?t=1182&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1341,
+      "title": "Nyhetsmeldinger",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa19122126/91c610ff-5.smil/thumb.jpg?t=1366&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1368,
+      "title": "Ny landbruksminister",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa19122126/91c610ff-5.smil/thumb.jpg?t=1393&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1500,
+      "title": "Julespleis",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa19122126/91c610ff-5.smil/thumb.jpg?t=1525&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1625,
+      "title": "Direkte",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa19122126/91c610ff-5.smil/thumb.jpg?t=1651&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1741,
+      "title": "Hvordan takle jula",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa19122126/91c610ff-5.smil/thumb.jpg?t=1766&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1849,
+      "title": "Gjest",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa19122126/91c610ff-5.smil/thumb.jpg?t=1874&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2058,
+      "title": "Orgelkonsert",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa19122126/91c610ff-5.smil/thumb.jpg?t=2083&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2158,
+      "title": "Sporten",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa19122126/91c610ff-5.smil/thumb.jpg?t=2183&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2164,
+      "title": "Protest avslått",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa19122126/91c610ff-5.smil/thumb.jpg?t=2189&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2228,
+      "title": "Slalåm 1 omg",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa19122126/91c610ff-5.smil/thumb.jpg?t=2254&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2250,
+      "title": "HamKam - KIL",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa19122126/91c610ff-5.smil/thumb.jpg?t=2276&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2332,
+      "title": "NM-vinneren",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa19122126/91c610ff-5.smil/thumb.jpg?t=2357&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2444,
+      "title": "Værmelding",
+      "img": "https://nrk-od-world-40.akamaized.net/open/ps/nnfa/nnfa19122126/91c610ff-5.smil/thumb.jpg?t=2469&scale=1920x1080&v=high"
+    }
+  ]
+}
