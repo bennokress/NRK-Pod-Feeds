@@ -1,0 +1,293 @@
+{
+  "version": "1.2.0",
+  "title": "Fikk munnkurv etter å ha blitt utsatt for vold",
+  "author": "NRK",
+  "podcastName": "Nyhetsmorgen",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Åpning 06:30",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 84,
+      "title": "Vold mot lærerassistent",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=109&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 219,
+      "title": "Midlertidig leder av FN",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=244&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 486,
+      "title": "Siste nytt",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=512&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 604,
+      "title": "Dyskalkuli – måtte stryke for å få hjelp",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=629&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 793,
+      "title": "Alkoholfrie drikkevarer",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=819&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1016,
+      "title": "Overskrifter 06:45",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=1042&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1059,
+      "title": "Eksportkontroll på databrikker",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=1085&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1205,
+      "title": "HamKam-Kongsvinger",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=1231&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1254,
+      "title": "Ordførere truer med rettssak",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=1279&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1434,
+      "title": "HamKam-Kongsvinger",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=1459&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1549,
+      "title": "Storfilmer redder kinoåret",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=1575&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1731,
+      "title": "Der ingen skulle tru",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=1757&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1797,
+      "title": "Åpning 07:00",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=1822&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1874,
+      "title": "Vold mot lærerassistent",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=1899&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2062,
+      "title": "Arbeidstilsynet om vold",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=2088&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2341,
+      "title": "Krigsfrykt i nord",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=2366&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2529,
+      "title": "Trump møter Eisenkot",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=2554&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2755,
+      "title": "Før Politisk kvarter",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=2780&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2778,
+      "title": "Overskrifter 07:15",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=2804&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2829,
+      "title": "Folk om smitte på kollektivtransport",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=2854&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2986,
+      "title": "Smittevern i jula",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=3012&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3409,
+      "title": "Mye søppel til jul",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=3434&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3565,
+      "title": "Bakemesterskapet",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=3591&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3599,
+      "title": "Overskrifter 07:30",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=3625&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3633,
+      "title": "Sier hun fikk munnkurv etter vold på skolen",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=3659&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3767,
+      "title": "Krigsfrykt i nord",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=3793&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3891,
+      "title": "Midlertidig leder av FN",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=3916&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3985,
+      "title": "Storfilmer redder kinoåret",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=4011&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4088,
+      "title": "Vi kjøper mer alkoholfritt",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=4114&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4200,
+      "title": "Kirken er populær i jula",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=4225&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4204,
+      "title": "Åpning 07:40",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=4229&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4217,
+      "title": "Kirken er populær i jula",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=4242&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5400,
+      "title": "NRK Nyheter 08:00",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=5425&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5580,
+      "title": "Åpning 08:03",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=5605&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5695,
+      "title": "Vold mot lærerassistent",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=5720&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5862,
+      "title": "Gaza nærmer seg 75.000 døde",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=5888&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6238,
+      "title": "Eksplosjonen i Serbia",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=6263&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6474,
+      "title": "Overskrifter 08:15",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=6500&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6514,
+      "title": "Dyskalkuli – måtte stryke for å få hjelp",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=6540&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6706,
+      "title": "HamKam-Kongsvinger",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=6731&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6741,
+      "title": "Innlandsoppgjør om Eliteserien",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=6766&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6969,
+      "title": "Erfaren sølvgutt",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=6994&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7336,
+      "title": "Hør Ekko i NRK P2",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=7362&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7395,
+      "title": "Overskrifter 08:30",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=7420&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7458,
+      "title": "Krigsfrykt i nord",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=7484&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7631,
+      "title": "Eksportkontroll på databrikker",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=7657&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7824,
+      "title": "Trumps presidentbibliotek",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=7849&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7978,
+      "title": "Lærer opplevde å få munnkurv etter vold",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=8004&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8040,
+      "title": "Ikke lov til å gi munnkurv",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=8066&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8084,
+      "title": "Overskrifter 08:45",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=8109&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8106,
+      "title": "Vold i Colombia",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=8132&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8378,
+      "title": "Storfilmer redder kinoåret",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=8404&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8488,
+      "title": "Årets spill",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=8514&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8795,
+      "title": "Vi kjøper mer alkoholfritt",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=8820&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8909,
+      "title": "Været i dag",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=8935&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8993,
+      "title": "Avslutning",
+      "img": "https://nrk-od-world-25.akamaized.net/open/ps/nnfa/nnfa05122226/6a4833db-5.smil/thumb.jpg?t=9003.44&scale=1920x1080&v=high"
+    }
+  ]
+}
