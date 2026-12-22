@@ -1,0 +1,123 @@
+{
+  "version": "1.2.0",
+  "title": "Kongen var redd for å miste henne",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen",
+  "chapters": [
+    {
+      "startTime": 11,
+      "title": "Dagsrevyen",
+      "img": "https://nrk-od-world-65.akamaized.net/open/ps/nnfa/nnfa19122226/853ff8da-7.smil/thumb.jpg?t=36&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 68,
+      "title": "Kongehuset",
+      "img": "https://nrk-od-world-65.akamaized.net/open/ps/nnfa/nnfa19122226/853ff8da-7.smil/thumb.jpg?t=94&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 299,
+      "title": "Gjest Hobbelstad",
+      "img": "https://nrk-od-world-65.akamaized.net/open/ps/nnfa/nnfa19122226/853ff8da-7.smil/thumb.jpg?t=325&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 425,
+      "title": "Senterpartiet",
+      "img": "https://nrk-od-world-65.akamaized.net/open/ps/nnfa/nnfa19122226/853ff8da-7.smil/thumb.jpg?t=450&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 555,
+      "title": "Lærervold",
+      "img": "https://nrk-od-world-65.akamaized.net/open/ps/nnfa/nnfa19122226/853ff8da-7.smil/thumb.jpg?t=581&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 746,
+      "title": "Nyhetsmeldinger",
+      "img": "https://nrk-od-world-65.akamaized.net/open/ps/nnfa/nnfa19122226/853ff8da-7.smil/thumb.jpg?t=772&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 870,
+      "title": "Barnetillegg",
+      "img": "https://nrk-od-world-65.akamaized.net/open/ps/nnfa/nnfa19122226/853ff8da-7.smil/thumb.jpg?t=895&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 978,
+      "title": "Eisenkot møter Trump",
+      "img": "https://nrk-od-world-65.akamaized.net/open/ps/nnfa/nnfa19122226/853ff8da-7.smil/thumb.jpg?t=1004&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1097,
+      "title": "Direkte Istanbul",
+      "img": "https://nrk-od-world-65.akamaized.net/open/ps/nnfa/nnfa19122226/853ff8da-7.smil/thumb.jpg?t=1122&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1208,
+      "title": "Utenriksnyheter",
+      "img": "https://nrk-od-world-65.akamaized.net/open/ps/nnfa/nnfa19122226/853ff8da-7.smil/thumb.jpg?t=1234&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1319,
+      "title": "Kommunedirektører",
+      "img": "https://nrk-od-world-65.akamaized.net/open/ps/nnfa/nnfa19122226/853ff8da-7.smil/thumb.jpg?t=1345&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1480,
+      "title": "Konkurranser blant barn",
+      "img": "https://nrk-od-world-65.akamaized.net/open/ps/nnfa/nnfa19122226/853ff8da-7.smil/thumb.jpg?t=1505&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1589,
+      "title": "Maradona dom",
+      "img": "https://nrk-od-world-65.akamaized.net/open/ps/nnfa/nnfa19122226/853ff8da-7.smil/thumb.jpg?t=1615&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1708,
+      "title": "Direkte Buenos Aires",
+      "img": "https://nrk-od-world-65.akamaized.net/open/ps/nnfa/nnfa19122226/853ff8da-7.smil/thumb.jpg?t=1734&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1844,
+      "title": "Bulkedagen",
+      "img": "https://nrk-od-world-65.akamaized.net/open/ps/nnfa/nnfa19122226/853ff8da-7.smil/thumb.jpg?t=1869&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1939,
+      "title": "Molter dyrt",
+      "img": "https://nrk-od-world-65.akamaized.net/open/ps/nnfa/nnfa19122226/853ff8da-7.smil/thumb.jpg?t=1964&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2039,
+      "title": "Frelsesarmeen",
+      "img": "https://nrk-od-world-65.akamaized.net/open/ps/nnfa/nnfa19122226/853ff8da-7.smil/thumb.jpg?t=2064&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2160,
+      "title": "Sporten",
+      "img": "https://nrk-od-world-65.akamaized.net/open/ps/nnfa/nnfa19122226/853ff8da-7.smil/thumb.jpg?t=2186&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2167,
+      "title": "Idrettsgallaen nominerte",
+      "img": "https://nrk-od-world-65.akamaized.net/open/ps/nnfa/nnfa19122226/853ff8da-7.smil/thumb.jpg?t=2192&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2218,
+      "title": "Cor Dekker",
+      "img": "https://nrk-od-world-65.akamaized.net/open/ps/nnfa/nnfa19122226/853ff8da-7.smil/thumb.jpg?t=2243&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2298,
+      "title": "HamKam jubel",
+      "img": "https://nrk-od-world-65.akamaized.net/open/ps/nnfa/nnfa19122226/853ff8da-7.smil/thumb.jpg?t=2324&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2378,
+      "title": "Styrkeløfteren som slo kreften",
+      "img": "https://nrk-od-world-65.akamaized.net/open/ps/nnfa/nnfa19122226/853ff8da-7.smil/thumb.jpg?t=2403&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2477,
+      "title": "Værmelding",
+      "img": "https://nrk-od-world-65.akamaized.net/open/ps/nnfa/nnfa19122226/853ff8da-7.smil/thumb.jpg?t=2503&scale=1920x1080&v=high"
+    }
+  ]
+}

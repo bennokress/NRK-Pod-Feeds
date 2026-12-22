@@ -1,0 +1,93 @@
+{
+  "version": "1.2.0",
+  "title": "Trump møter Eisenkot",
+  "author": "NRK",
+  "podcastName": "Dagsnytt 18",
+  "chapters": [
+    {
+      "startTime": 3,
+      "title": "Dagsnytt atten",
+      "img": "https://nrk-od-world-27.akamaized.net/open/ps/nnfa/nnfa56122226/2f8f7e74-5.smil/thumb.jpg?t=28&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 58,
+      "title": "Eisenkot møter Trump",
+      "img": "https://nrk-od-world-27.akamaized.net/open/ps/nnfa/nnfa56122226/2f8f7e74-5.smil/thumb.jpg?t=83&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 478,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-27.akamaized.net/open/ps/nnfa/nnfa56122226/2f8f7e74-5.smil/thumb.jpg?t=503&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 488,
+      "title": "NRK beklager",
+      "img": "https://nrk-od-world-27.akamaized.net/open/ps/nnfa/nnfa56122226/2f8f7e74-5.smil/thumb.jpg?t=513&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 517,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-27.akamaized.net/open/ps/nnfa/nnfa56122226/2f8f7e74-5.smil/thumb.jpg?t=543&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 528,
+      "title": "FN - ny leder",
+      "img": "https://nrk-od-world-27.akamaized.net/open/ps/nnfa/nnfa56122226/2f8f7e74-5.smil/thumb.jpg?t=553&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1453,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-27.akamaized.net/open/ps/nnfa/nnfa56122226/2f8f7e74-5.smil/thumb.jpg?t=1479&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1464,
+      "title": "Kommer senere",
+      "img": "https://nrk-od-world-27.akamaized.net/open/ps/nnfa/nnfa56122226/2f8f7e74-5.smil/thumb.jpg?t=1489&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1483,
+      "title": "Uke 53",
+      "img": "https://nrk-od-world-27.akamaized.net/open/ps/nnfa/nnfa56122226/2f8f7e74-5.smil/thumb.jpg?t=1508&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1858,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-27.akamaized.net/open/ps/nnfa/nnfa56122226/2f8f7e74-5.smil/thumb.jpg?t=1884&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1868,
+      "title": "Preken-kritikk",
+      "img": "https://nrk-od-world-27.akamaized.net/open/ps/nnfa/nnfa56122226/2f8f7e74-5.smil/thumb.jpg?t=1894&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2444,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-27.akamaized.net/open/ps/nnfa/nnfa56122226/2f8f7e74-5.smil/thumb.jpg?t=2470&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2454,
+      "title": "Frankrike",
+      "img": "https://nrk-od-world-27.akamaized.net/open/ps/nnfa/nnfa56122226/2f8f7e74-5.smil/thumb.jpg?t=2480&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3001,
+      "title": "JINGLE",
+      "img": "https://nrk-od-world-27.akamaized.net/open/ps/nnfa/nnfa56122226/2f8f7e74-5.smil/thumb.jpg?t=3027&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3012,
+      "title": "KI i leker",
+      "img": "https://nrk-od-world-27.akamaized.net/open/ps/nnfa/nnfa56122226/2f8f7e74-5.smil/thumb.jpg?t=3037&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3514,
+      "title": "AVSLUTNING",
+      "img": "https://nrk-od-world-27.akamaized.net/open/ps/nnfa/nnfa56122226/2f8f7e74-5.smil/thumb.jpg?t=3539&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3527,
+      "title": "SLUTTKJENNING",
+      "img": "https://nrk-od-world-27.akamaized.net/open/ps/nnfa/nnfa56122226/2f8f7e74-5.smil/thumb.jpg?t=3545.84&scale=1920x1080&v=high"
+    }
+  ]
+}
