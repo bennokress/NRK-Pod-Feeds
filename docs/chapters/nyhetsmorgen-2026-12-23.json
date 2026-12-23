@@ -1,0 +1,293 @@
+{
+  "version": "1.2.0",
+  "title": "Clint Eastwood er død",
+  "author": "NRK",
+  "podcastName": "Nyhetsmorgen",
+  "chapters": [
+    {
+      "startTime": 1,
+      "title": "Åpning 06:30",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=26&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 62,
+      "title": "Trump møtte Eisenkot",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=88&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 240,
+      "title": "Clint Eastwood (96) er død",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=266&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 392,
+      "title": "Siste nytt",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=418&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 525,
+      "title": "Bompengesjokk",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=551&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 708,
+      "title": "Fentanylbehandling til fødende",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=734&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 839,
+      "title": "125 år siden første julegryte",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=865&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 985,
+      "title": "Overskrifter 06:45",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=1011&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1039,
+      "title": "Våpenhvile i Ukraina",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=1065&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1233,
+      "title": "Eksamen i januar",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=1259&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1425,
+      "title": "Chalamet advarer mot KI",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=1450&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1605,
+      "title": "Gamal julepynt",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=1630&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1771,
+      "title": "Julesteming med Live og Ronny",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=1796&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1800,
+      "title": "Åpning 07:00",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=1825&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1885,
+      "title": "Clint Eastwood (96) er død",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=1910&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2100,
+      "title": "Clint Eastwood ble 96 år gammel",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=2126&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2318,
+      "title": "Eisenkot møtte Trump",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=2344&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2506,
+      "title": "Digital sikkerhet i jula",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=2532&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2656,
+      "title": "Overskrifter 07:15",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=2681&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2779,
+      "title": "Ansatte får etterbetalt",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=2804&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2958,
+      "title": "Før Politisk kvarter",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=2983&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3053,
+      "title": "Borna som gruer seg til jul",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=3078&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3383,
+      "title": "Ønsketreet",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=3408&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3568,
+      "title": "Hurtig og lyn-sjakk starter 2. juledag",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=3593&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3599,
+      "title": "Overskrifter 07:30",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=3625&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3634,
+      "title": "Clint Eastwood er død",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=3660&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3762,
+      "title": "Filmkritiker om Eastwood",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=3787&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3764,
+      "title": "Trump møtte Eisenkot",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=3789&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3868,
+      "title": "Ansatte får etterbetalt",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=3893&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 3978,
+      "title": "Bompengesjokk i Ryfylke",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=4003&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4102,
+      "title": "Eksamen i januar",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=4127&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4200,
+      "title": "Åpning 07:40",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=4225&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 4214,
+      "title": "Cor Dekker videre i dart-VM",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=4239&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5400,
+      "title": "NRK Nyheter 08:00",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=5425&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5580,
+      "title": "Åpning 08:03",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=5605&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5640,
+      "title": "Clint Eastwood er død",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=5665&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 5733,
+      "title": "Einar Aarvig om Eastwood",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=5759&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6021,
+      "title": "Bompengesjokk",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=6046&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6222,
+      "title": "Nvidia-brikker i iranske droner",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=6247&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6363,
+      "title": "Overskrifter 08:15",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=6388&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6394,
+      "title": "VM i lyn- og hurtigsjakk",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=6420&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6676,
+      "title": "Trump møtte Eisenkot",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=6701&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6844,
+      "title": "Fentanylbehandling til fødende",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=6870&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 6981,
+      "title": "Optimale forhold for julenissen",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=7006&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7177,
+      "title": "Hør Ekko i NRK P2",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=7203&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7241,
+      "title": "Overskrifter 08:30",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=7266&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7357,
+      "title": "Clint Eastwood (96) er død",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=7382&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7508,
+      "title": "Clint Eastwood ble 96 år gammel",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=7534&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7712,
+      "title": "Ansatte får etterbetalt",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=7737&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7890,
+      "title": "Eksamen i januar",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=7916&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 7996,
+      "title": "Borna som gruer seg til jul",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=8022&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8246,
+      "title": "Overskrifter 08:45",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=8271&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8282,
+      "title": "Digital sikkerhet i jula",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=8308&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8486,
+      "title": "Anmeldelse: «ViQueens»",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=8512&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8763,
+      "title": "Gamal julepynt",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=8789&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8893,
+      "title": "Været i dag",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=8918&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 8988,
+      "title": "Avslutning",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa05122326/a3aa11c3-5.smil/thumb.jpg?t=9003.32&scale=1920x1080&v=high"
+    }
+  ]
+}
