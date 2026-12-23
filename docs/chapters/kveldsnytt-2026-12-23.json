@@ -1,0 +1,73 @@
+{
+  "version": "1.2.0",
+  "title": "180 passasjerer evakuert",
+  "author": "NRK",
+  "podcastName": "Kveldsnytt",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "VIGNETT",
+      "img": "https://nrk-od-world-15.akamaized.net/open/ps/nnfa/nnfa23122326/7b42aaa5-7.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 37,
+      "title": "Fly evakuert",
+      "img": "https://nrk-od-world-15.akamaized.net/open/ps/nnfa/nnfa23122326/7b42aaa5-7.smil/thumb.jpg?t=62&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 100,
+      "title": "Mehl og Sp",
+      "img": "https://nrk-od-world-15.akamaized.net/open/ps/nnfa/nnfa23122326/7b42aaa5-7.smil/thumb.jpg?t=126&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 214,
+      "title": "Coop dataangrep",
+      "img": "https://nrk-od-world-15.akamaized.net/open/ps/nnfa/nnfa23122326/7b42aaa5-7.smil/thumb.jpg?t=240&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 244,
+      "title": "STK-PAKKE",
+      "img": "https://nrk-od-world-15.akamaized.net/open/ps/nnfa/nnfa23122326/7b42aaa5-7.smil/thumb.jpg?t=269&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 270,
+      "title": "Våpenhvile trådt i kraft",
+      "img": "https://nrk-od-world-15.akamaized.net/open/ps/nnfa/nnfa23122326/7b42aaa5-7.smil/thumb.jpg?t=296&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 376,
+      "title": "STK-PAKKE",
+      "img": "https://nrk-od-world-15.akamaized.net/open/ps/nnfa/nnfa23122326/7b42aaa5-7.smil/thumb.jpg?t=401&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 403,
+      "title": "Juleblålys og barn",
+      "img": "https://nrk-od-world-15.akamaized.net/open/ps/nnfa/nnfa23122326/7b42aaa5-7.smil/thumb.jpg?t=428&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 498,
+      "title": "Alpint",
+      "img": "https://nrk-od-world-15.akamaized.net/open/ps/nnfa/nnfa23122326/7b42aaa5-7.smil/thumb.jpg?t=523&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 563,
+      "title": "Jæger isbader",
+      "img": "https://nrk-od-world-15.akamaized.net/open/ps/nnfa/nnfa23122326/7b42aaa5-7.smil/thumb.jpg?t=589&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 643,
+      "title": "Julenissen Rovaniemi",
+      "img": "https://nrk-od-world-15.akamaized.net/open/ps/nnfa/nnfa23122326/7b42aaa5-7.smil/thumb.jpg?t=668&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 665,
+      "title": "Været Kveldsnytt",
+      "img": "https://nrk-od-world-15.akamaized.net/open/ps/nnfa/nnfa23122326/7b42aaa5-7.smil/thumb.jpg?t=691&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 733,
+      "title": "AVSLUTT",
+      "img": "https://nrk-od-world-15.akamaized.net/open/ps/nnfa/nnfa23122326/7b42aaa5-7.smil/thumb.jpg?t=753.48&scale=1920x1080&v=high"
+    }
+  ]
+}
