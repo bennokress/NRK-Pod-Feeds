@@ -1,0 +1,53 @@
+{
+  "version": "1.2.0",
+  "title": "Kom til kirken",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen",
+  "chapters": [
+    {
+      "startTime": 10,
+      "title": "Dagsrevyen",
+      "img": "https://nrk-od-world-13.akamaized.net/open/ps/nnfa/nnfa19122426/3bb80529-6.smil/thumb.jpg?t=35&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 50,
+      "title": "Ukraina",
+      "img": "https://nrk-od-world-13.akamaized.net/open/ps/nnfa/nnfa19122426/3bb80529-6.smil/thumb.jpg?t=76&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 229,
+      "title": "Kongefamilien",
+      "img": "https://nrk-od-world-13.akamaized.net/open/ps/nnfa/nnfa19122426/3bb80529-6.smil/thumb.jpg?t=254&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 346,
+      "title": "Nyhetsmeldinger",
+      "img": "https://nrk-od-world-13.akamaized.net/open/ps/nnfa/nnfa19122426/3bb80529-6.smil/thumb.jpg?t=371&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 424,
+      "title": "Erik Solér død",
+      "img": "https://nrk-od-world-13.akamaized.net/open/ps/nnfa/nnfa19122426/3bb80529-6.smil/thumb.jpg?t=449&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 536,
+      "title": "Utenriksnyheter",
+      "img": "https://nrk-od-world-13.akamaized.net/open/ps/nnfa/nnfa19122426/3bb80529-6.smil/thumb.jpg?t=561&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 735,
+      "title": "Julegudstjenester",
+      "img": "https://nrk-od-world-13.akamaized.net/open/ps/nnfa/nnfa19122426/3bb80529-6.smil/thumb.jpg?t=760&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 842,
+      "title": "Julehandel",
+      "img": "https://nrk-od-world-13.akamaized.net/open/ps/nnfa/nnfa19122426/3bb80529-6.smil/thumb.jpg?t=868&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 936,
+      "title": "Værmelding",
+      "img": "https://nrk-od-world-13.akamaized.net/open/ps/nnfa/nnfa19122426/3bb80529-6.smil/thumb.jpg?t=962&scale=1920x1080&v=high"
+    }
+  ]
+}
