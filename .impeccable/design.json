@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-05-10T00:00:00Z",
+  "title": "Design System: NRK Dagsrevyen Video Podcasts",
+  "extensions": {
+    "colorMeta": {
+      "newsprint-blue": {
+        "role": "neutral",
+        "displayName": "Newsprint Blue",
+        "canonical": "#eef5ff",
+        "tonalRamp": ["#061629", "#0a2343", "#0c366c", "#114f9d", "#1767ce", "#649be2", "#b2cff5", "#eef5ff"]
+      },
+      "press-ink": {
+        "role": "neutral",
+        "displayName": "Press Ink",
+        "canonical": "#0a2343",
+        "tonalRamp": ["#061629", "#0a2343", "#0c366c", "#114f9d", "#1767ce", "#649be2", "#b2cff5", "#eef5ff"]
+      },
+      "marginal-gray": {
+        "role": "neutral",
+        "displayName": "Marginal Gray",
+        "canonical": "#56565c",
+        "tonalRamp": ["#131317", "#1d1d21", "#36363b", "#56565c", "#818082", "#9b9a9b", "#d0cdcd", "#f7f4f2"]
+      },
+      "hairline-blue": {
+        "role": "neutral",
+        "displayName": "Hairline Blue",
+        "canonical": "#b2cff5",
+        "tonalRamp": ["#061629", "#0a2343", "#0c366c", "#114f9d", "#1767ce", "#649be2", "#b2cff5", "#eef5ff"]
+      },
+      "cover-wash": {
+        "role": "neutral",
+        "displayName": "Cover Wash",
+        "canonical": "#d9e9ff",
+        "tonalRamp": ["#061629", "#0a2343", "#0c366c", "#114f9d", "#1767ce", "#649be2", "#b2cff5", "#eef5ff"]
+      },
+      "late-edition-navy": {
+        "role": "primary",
+        "displayName": "Late Edition Navy",
+        "canonical": "#114f9d",
+        "tonalRamp": ["#061629", "#0a2343", "#0c366c", "#114f9d", "#1767ce", "#649be2", "#b2cff5", "#eef5ff"]
+      },
+      "pressroom-indigo": {
+        "role": "primary",
+        "displayName": "Pressroom Indigo",
+        "canonical": "#073b84",
+        "tonalRamp": ["#061629", "#0a2343", "#0c366c", "#073b84", "#114f9d", "#649be2", "#b2cff5", "#eef5ff"]
+      },
+      "on-air-green": {
+        "role": "tertiary",
+        "displayName": "On Air Green",
+        "canonical": "#37b359",
+        "tonalRamp": ["#001a04", "#052b0e", "#0c551f", "#138031", "#10a339", "#37b359", "#83d499", "#d0f5d9"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Masthead title only. Variable axes opsz: 144 + SOFT: 60-100 carry the wordmark feel."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Each dispatch's title. Same size across all three, never larger than the masthead floor."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Masthead deck (the lead paragraph below the hero)."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Colophon paragraphs. Default for prose content."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Meta-bar date and status, dispatch category labels. Always small-caps via font-variant-caps."
+      },
+      "byline": {
+        "displayName": "Byline",
+        "purpose": "Italic descriptive line under each dispatch title (Main edition · weeknights at 7pm)."
+      }
+    },
+    "shadows": [
+      {
+        "name": "status-halo",
+        "value": "0 0 0 0.18em color-mix(in oklch, #37b359 25%, transparent)",
+        "purpose": "Soft ring around the On Air Green status dot. Only shadow in the system."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-quint",
+        "value": "cubic-bezier(0.2, 0.8, 0.2, 1)",
+        "purpose": "Cover hover scale + filter transition (500ms), toast slide-in (220ms)."
+      },
+      {
+        "name": "ease-default",
+        "value": "ease",
+        "purpose": "Color and underline-color transitions on actions and dot (150ms)."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stack",
+        "value": "620px",
+        "purpose": "Below this width the dispatch grid collapses to a single column and the cover spans full width."
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Action Primary",
+      "kind": "button",
+      "refersTo": "action-primary",
+      "description": "Subscribe affordance. Text link with leading chevron. Hovers to a deeper navy with a soft accent underline.",
+      "html": "<a class=\"ds-action ds-action--primary\" href=\"#\"><span class=\"ds-action__arrow\" aria-hidden=\"true\">›</span><span class=\"ds-action__label\">Subscribe in Apple Podcasts</span></a>",
+      "css": ".ds-action { display: inline-flex; align-items: center; gap: 0.4em; font-family: 'Fraunces', 'Times New Roman', Georgia, serif; font-size: 1rem; font-weight: 500; font-variation-settings: 'opsz' 12, 'wght' 500; text-decoration: none; cursor: pointer; transition: color 0.15s ease; border-radius: 3px; } .ds-action__arrow { flex-shrink: 0; transform: translateY(-0.08em); } .ds-action__label { text-decoration: underline; text-underline-offset: 0.22em; text-decoration-thickness: 1px; text-decoration-color: transparent; transition: text-decoration-color 0.15s ease; } .ds-action--primary { color: #114f9d; } .ds-action--primary:hover { color: #073b84; } .ds-action--primary:hover .ds-action__label { text-decoration-color: rgba(17, 79, 157, 0.35); } .ds-action:focus-visible { outline: 2px solid #0a2343; outline-offset: 4px; }"
+    },
+    {
+      "name": "Action Ghost",
+      "kind": "button",
+      "refersTo": "action-ghost",
+      "description": "Secondary affordance (Copy URL). Same chevron pattern as primary, inherits the page text color, hovers to the navy accent.",
+      "html": "<button class=\"ds-action ds-action--ghost\" type=\"button\"><span class=\"ds-action__arrow\" aria-hidden=\"true\">›</span><span class=\"ds-action__label\">Copy Feed URL</span></button>",
+      "css": ".ds-action { display: inline-flex; align-items: center; gap: 0.4em; font-family: 'Fraunces', 'Times New Roman', Georgia, serif; font-size: 1rem; font-weight: 500; font-variation-settings: 'opsz' 12, 'wght' 500; background: none; border: none; padding: 0; cursor: pointer; transition: color 0.15s ease; border-radius: 3px; color: #0a2343; } .ds-action__arrow { flex-shrink: 0; transform: translateY(-0.08em); } .ds-action__label { text-decoration: underline; text-underline-offset: 0.22em; text-decoration-thickness: 1px; text-decoration-color: transparent; transition: text-decoration-color 0.15s ease; } .ds-action--ghost:hover { color: #114f9d; } .ds-action--ghost:hover .ds-action__label { text-decoration-color: rgba(17, 79, 157, 0.35); } .ds-action:focus-visible { outline: 2px solid #0a2343; outline-offset: 4px; }"
+    },
+    {
+      "name": "Hairline Rule",
+      "kind": "custom",
+      "refersTo": "rule-hairline",
+      "description": "1px soft horizontal rule between dispatches. Quietly visible, never dominant.",
+      "html": "<hr class=\"ds-rule\">",
+      "css": ".ds-rule { border: none; border-top: 1px solid #b2cff5; margin: 3.5rem 0; }"
+    },
+    {
+      "name": "Thick Rule",
+      "kind": "custom",
+      "refersTo": "rule-thick",
+      "description": "3px Press Ink rule that bookends the dispatch list (above the first, below the last).",
+      "html": "<hr class=\"ds-rule ds-rule--thick\">",
+      "css": ".ds-rule { border: none; margin: 3.5rem 0; } .ds-rule--thick { border-top: 3px solid #0a2343; }"
+    },
+    {
+      "name": "Dispatch Title",
+      "kind": "custom",
+      "refersTo": "headline",
+      "description": "Italic display heading for each dispatch. Anchored to --podcast-title-size.",
+      "html": "<h2 class=\"ds-dispatch-title\"><em>Dagsrevyen</em></h2>",
+      "css": ".ds-dispatch-title { font-family: 'Fraunces', 'Times New Roman', Georgia, serif; font-size: 2.75rem; font-weight: 500; line-height: 1; letter-spacing: -0.018em; font-variation-settings: 'opsz' 72, 'SOFT' 60, 'wght' 500; margin: 0 0 0.35em; color: #0a2343; } .ds-dispatch-title em { font-style: italic; }"
+    },
+    {
+      "name": "Category Label",
+      "kind": "chip",
+      "refersTo": "label",
+      "description": "Small-caps Norwegian category tag above each dispatch title. Late Edition Navy.",
+      "html": "<span class=\"ds-category\">Hovedsending</span>",
+      "css": ".ds-category { display: inline-block; font-family: 'Fraunces', 'Times New Roman', Georgia, serif; font-size: 0.78rem; font-weight: 600; font-variation-settings: 'opsz' 9, 'wght' 600; font-variant-caps: all-small-caps; letter-spacing: 0.13em; color: #114f9d; }"
+    },
+    {
+      "name": "Status Dot",
+      "kind": "custom",
+      "refersTo": "status-dot",
+      "description": "0.5em On Air Green dot with a 25%-opacity halo. Inline with the meta-bar status text.",
+      "html": "<span class=\"ds-status\"><span class=\"ds-dot\" aria-hidden=\"true\"></span>Last build: 14 hours ago</span>",
+      "css": ".ds-status { display: inline-flex; align-items: center; font-family: 'Fraunces', 'Times New Roman', Georgia, serif; font-size: 0.78rem; font-weight: 500; font-variation-settings: 'opsz' 9, 'wght' 500; font-variant-caps: all-small-caps; letter-spacing: 0.12em; color: #56565c; } .ds-dot { width: 0.5em; height: 0.5em; border-radius: 50%; display: inline-block; vertical-align: middle; margin-right: 0.5em; background: #37b359; box-shadow: 0 0 0 0.18em rgba(55, 179, 89, 0.25); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Late Edition",
+    "overview": "A weekend newspaper masthead for three video feeds. The page evokes the colophon of a national broadcaster's late edition: quiet, editorially confident, Norwegian-public-service in its restraint. Fraunces variable serif carries everything from the hero italic through the small-caps labels. NRK's own core-blue tokens carry the colour. There is no marketing energy: no pill buttons, no gradients, no surfaces, no urgency.",
+    "keyCharacteristics": [
+      "A single typographic family (Fraunces variable) doing every job",
+      "A single chromatic commitment (NRK core-blue scale)",
+      "Hairline rules and whitespace as the only structural devices, no cards, no surfaces",
+      "Light and dark themes, both editorial, dark mode is not the default",
+      "Three identical dispatch rows treated as one repeating editorial block, separated by hairlines"
+    ],
+    "rules": [
+      {
+        "name": "The One Voice Rule",
+        "body": "Late Edition Navy is the only chromatic commitment of the page. It stands in for any other accent. Marketing-style multi-colour palettes are forbidden. If a new element needs visual prominence, it earns it via type weight or whitespace, not a new colour.",
+        "section": "colors"
+      },
+      {
+        "name": "The No-Pure-Black-or-White Rule",
+        "body": "Every neutral in the palette is tinted toward the NRK blue hue. #000 and #fff are never used.",
+        "section": "colors"
+      },
+      {
+        "name": "The Title-Floor Rule",
+        "body": "The masthead title and every podcast title are bound to the same CSS variable, --podcast-title-size. The masthead's clamp floor IS the podcast titles' fixed size. The page title can never visually shrink below the podcast titles below it.",
+        "section": "typography"
+      },
+      {
+        "name": "The One-Family Rule",
+        "body": "Fraunces is the only typeface, full stop. No system sans for buttons, no monospace for code or URLs. If a role appears that seems to need a second family, change the role.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat-By-Default Rule",
+        "body": "No drop-shadows on any container. No elevation tokens. If something needs to feel separate from its surroundings, it gets a hairline rule above and below, not a card.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do drive every chromatic decision through the NRK core-blue token scale. New colours come from the scale, not from outside it.",
+      "Do use Fraunces variable axes (opsz, wght, SOFT, italic) to build hierarchy. A second typeface is forbidden.",
+      "Do separate sections with hairline rules, not surfaces. The page has zero box-shadow on any structural element.",
+      "Do anchor the masthead-floor and dispatch-title to the same CSS variable (--podcast-title-size). The relationship is the design.",
+      "Do keep all interactions text-affordances. The chevron and the underline-on-hover are the entire visual vocabulary for 'this is clickable'.",
+      "Do write Norwegian small-caps category labels (Hovedsending, Senkveldssending, Internasjonal utgave) where the content carries them. The bilingual surface is a feature."
+    ],
+    "donts": [
+      "Don't use pill buttons, drop-shadows, gradient backgrounds, or any SaaS-Dashboard / Vercel-Template visual cues. PRODUCT.md rejects this look explicitly.",
+      "Don't add cyan/purple gradients, glow effects, gradient text headlines, or glassmorphism. AI-Slop Landing patterns are out.",
+      "Don't use mono-font, neon-on-dark, or ASCII decoration. The Tech-Bro personal-site idiom is rejected.",
+      "Don't wrap a dispatch (or anything else) in a card with a background colour or box-shadow. Hairlines and whitespace do that work.",
+      "Don't introduce a second typeface. Fraunces is the only family.",
+      "Don't introduce a second chromatic accent. Late Edition Navy is the only voice. On Air Green is structurally exempt because it carries pipeline status, not visual weight.",
+      "Don't use em dashes in copy. Use commas, colons, parentheses, or two sentences. Also not double hyphens.",
+      "Don't use #000 or #fff. Every neutral is tinted toward the NRK blue hue.",
+      "Don't add side-stripe borders (border-left greater than 1px as a coloured accent). Per the impeccable absolute bans.",
+      "Don't apply faux-vintage filters, sepia, paper-tear textures, or any other newspaper-pastiche. Editorial gravitas, not costume."
+    ]
+  }
+}
