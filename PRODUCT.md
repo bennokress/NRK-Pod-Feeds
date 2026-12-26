@@ -6,7 +6,7 @@ brand
 
 ## Users
 
-A single primary user: the maintainer (Benno Kress). Visits the page to copy a feed URL or to one-click subscribe in Apple Podcasts when (re-)setting up a podcast app. Occasional secondary traffic from anyone who follows the GitHub link in a podcast feed and ends up on the page; the design does not optimise for them, but their needs (clear disclaimer, working subscribe link) are still met.
+A single primary user: the maintainer (Benno Kress). Visits the page to copy a feed URL or to one-click subscribe in Apple Podcasts when (re-)setting up a podcast app. Occasional secondary traffic from anyone who follows the GitHub link in a podcast feed and ends up on the page. The design does not optimise for them, but their needs (clear disclaimer, working subscribe link) are still met.
 
 The job-to-be-done is small and recurring: get a feed into a podcast player with as little friction as possible, and trust at a glance that the feeds are current.
 

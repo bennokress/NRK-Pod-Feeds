@@ -60,7 +60,7 @@
       },
       "headline": {
         "displayName": "Headline",
-        "purpose": "Each dispatch's title. Same size across all three; never larger than the masthead floor."
+        "purpose": "Each dispatch's title. Same size across all three, never larger than the masthead floor."
       },
       "title": {
         "displayName": "Title",
@@ -166,12 +166,12 @@
   ],
   "narrative": {
     "northStar": "The Late Edition",
-    "overview": "A weekend newspaper masthead for three video feeds. The page evokes the colophon of a national broadcaster's late edition: quiet, editorially confident, Norwegian-public-service in its restraint. Fraunces variable serif carries everything from the hero italic through the small-caps labels; NRK's own core-blue tokens carry the colour. There is no marketing energy: no pill buttons, no gradients, no surfaces, no urgency.",
+    "overview": "A weekend newspaper masthead for three video feeds. The page evokes the colophon of a national broadcaster's late edition: quiet, editorially confident, Norwegian-public-service in its restraint. Fraunces variable serif carries everything from the hero italic through the small-caps labels. NRK's own core-blue tokens carry the colour. There is no marketing energy: no pill buttons, no gradients, no surfaces, no urgency.",
     "keyCharacteristics": [
       "A single typographic family (Fraunces variable) doing every job",
       "A single chromatic commitment (NRK core-blue scale)",
       "Hairline rules and whitespace as the only structural devices, no cards, no surfaces",
-      "Light and dark themes, both editorial; dark mode is not the default",
+      "Light and dark themes, both editorial, dark mode is not the default",
       "Three identical dispatch rows treated as one repeating editorial block, separated by hairlines"
     ],
     "rules": [
@@ -216,7 +216,7 @@
       "Don't wrap a dispatch (or anything else) in a card with a background colour or box-shadow. Hairlines and whitespace do that work.",
       "Don't introduce a second typeface. Fraunces is the only family.",
       "Don't introduce a second chromatic accent. Late Edition Navy is the only voice. On Air Green is structurally exempt because it carries pipeline status, not visual weight.",
-      "Don't use em dashes in copy. Use commas, colons, semicolons, periods, or parentheses. Also not double hyphens.",
+      "Don't use em dashes in copy. Use commas, colons, parentheses, or two sentences. Also not double hyphens.",
       "Don't use #000 or #fff. Every neutral is tinted toward the NRK blue hue.",
       "Don't add side-stripe borders (border-left greater than 1px as a coloured accent). Per the impeccable absolute bans.",
       "Don't apply faux-vintage filters, sepia, paper-tear textures, or any other newspaper-pastiche. Editorial gravitas, not costume."

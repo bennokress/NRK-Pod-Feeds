@@ -93,15 +93,15 @@ components:
 
 **Creative North Star: "The Late Edition"**
 
-A weekend newspaper masthead for three video feeds. The page evokes the colophon of a national broadcaster's late edition: quiet, editorially confident, Norwegian-public-service in its restraint. Fraunces variable serif carries everything from the hero italic through the small-caps labels; NRK's own `core-blue` tokens carry the colour. There is no marketing energy: no pill buttons, no gradients, no surfaces, no urgency.
+A weekend newspaper masthead for three video feeds. The page evokes the colophon of a national broadcaster's late edition: quiet, editorially confident, Norwegian-public-service in its restraint. Fraunces variable serif carries everything from the hero italic through the small-caps labels. NRK's own `core-blue` tokens carry the colour. There is no marketing energy: no pill buttons, no gradients, no surfaces, no urgency.
 
-What this system rejects, lifted directly from PRODUCT.md: SaaS-Dashboard / Vercel-Template-Look (pill buttons with drop-shadows, identical icon-heading-text card grids, gradient hero, system-font defaults); AI-Slop Landing pages (cyan/purple gradients, glow effects, gradient text headlines, glassmorphism); Tech-Bro personal sites (mono-font everywhere, neon-on-dark, ASCII decorations). The newspaper idiom is welcome only when treated seriously, no faux-vintage filters, sepia textures, or paper-tear pastiche.
+What this system rejects, lifted directly from PRODUCT.md: SaaS-Dashboard / Vercel-Template-Look (pill buttons with drop-shadows, identical icon-heading-text card grids, gradient hero, system-font defaults), AI-Slop Landing pages (cyan/purple gradients, glow effects, gradient text headlines, glassmorphism), and Tech-Bro personal sites (mono-font everywhere, neon-on-dark, ASCII decorations). The newspaper idiom is welcome only when treated seriously, no faux-vintage filters, sepia textures, or paper-tear pastiche.
 
 **Key Characteristics:**
 - A single typographic family (Fraunces variable) doing every job
 - A single chromatic commitment (NRK `core-blue` scale)
 - Hairline rules and whitespace as the only structural devices, no cards, no surfaces
-- Light and dark themes, both editorial; dark mode is not the default
+- Light and dark themes, both editorial, dark mode is not the default
 - Three identical dispatch rows treated as one repeating editorial block, separated by hairlines
 
 ## 2. Colors
@@ -118,7 +118,7 @@ A two-axis palette: Late Edition Navy as the singular accent, NRK's neutral blue
 ### Neutral
 - **Newsprint Blue** (`#eef5ff`): the page surface. NRK's `core-blue-50`, quietly tinted toward the brand hue, never pure white.
 - **Press Ink** (`#0a2343`): body text and the thick masthead rule. NRK's `core-blue-900`, never pure black.
-- **Marginal Gray** (`#56565c`): the meta-bar status text and the dispatch byline. The only neutral that isn't blue-derived; sits comfortably alongside Press Ink because of NRK's own warm-neutral pairing.
+- **Marginal Gray** (`#56565c`): the meta-bar status text and the dispatch byline. The only neutral that isn't blue-derived. Sits comfortably alongside Press Ink because of NRK's own warm-neutral pairing.
 - **Hairline Blue** (`#b2cff5`): the soft horizontal rules between dispatches. Strong enough to read, faint enough to disappear when squinted at.
 - **Cover Wash** (`#d9e9ff`): placeholder colour shown if a cover image fails to load.
 
@@ -136,7 +136,7 @@ A mirror, not a darkening: the same NRK blue scale, inverted positions. Backgrou
 **Label font:** Same Fraunces, rendered with `font-variant-caps: all-small-caps` and tracking.
 **Mono font:** None.
 
-**Character:** A single voice across every type role. Variable axes do the work that font pairing usually does, `opsz: 144` and `SOFT: 100` give the masthead its display weight; `opsz: 9` flattens the small-caps labels into utility type. The italic axis makes "Dagsrevyen" feel like a wordmark.
+**Character:** A single voice across every type role. Variable axes do the work that font pairing usually does, `opsz: 144` and `SOFT: 100` give the masthead its display weight, `opsz: 9` flattens the small-caps labels into utility type. The italic axis makes "Dagsrevyen" feel like a wordmark.
 
 ### Hierarchy
 - **Display** (Fraunces 400 italic + 500, `clamp(2.75rem, 9.5vw, 5.75rem)`, line-height 0.95, letter-spacing -0.025em, opsz 144, SOFT 60-100): the masthead "Dagsrevyen, on demand." Wraps between the two spans below ~600px viewport, never inside "on demand." (`white-space: nowrap`). Floor locks to the `--podcast-title-size` token.
@@ -163,7 +163,7 @@ The system is **flat by intent.** No cards, no surfaces, no `box-shadow` on any 
 
 ## 5. Components
 
-The component philosophy in one phrase: **refined and restrained.** Every interactive element is text plus a chevron; every structural separator is a 1px or 3px line; every container is invisible.
+The component philosophy in one phrase: **refined and restrained.** Every interactive element is text plus a chevron, every structural separator is a 1px or 3px line, every container is invisible.
 
 ### Masthead
 The page's identity. Italic + roman pair on one line at desktop, stacked at narrow viewports. **Type:** Display role (clamp 2.75-5.75rem). **Wrap:** between the two spans only, never inside "on demand." (`white-space: nowrap` on each span).
@@ -174,7 +174,7 @@ The page's identity. Italic + roman pair on one line at desktop, stacked at narr
 
 ### Dispatch
 Three identical rows, no lead/sub distinction. Two-column grid, `auto 1fr` with a `2rem` gap. Cover left (320×180, 16:9), body right.
-- **Cover:** `object-fit: cover` over the Cover Wash placeholder; subtle `saturate(0.92) contrast(1.02)` filter at rest, lifts to `1.05/1.05` plus a `1.025` scale on hover. Hover transition is `cubic-bezier(0.2, 0.8, 0.2, 1)`, 500ms.
+- **Cover:** `object-fit: cover` over the Cover Wash placeholder. Subtle `saturate(0.92) contrast(1.02)` filter at rest, lifts to `1.05/1.05` plus a `1.025` scale on hover. Hover transition is `cubic-bezier(0.2, 0.8, 0.2, 1)`, 500ms.
 - **Body:** category label, title, byline, action row.
 - **Mobile (`max-width: 620px`):** stacks to single column, cover spans full width at 16:9 with no max-width cap.
 
@@ -214,7 +214,7 @@ Fixed-bottom copy-confirmation pill. Background Press Ink, text Newsprint Blue (
 - **Don't** wrap a dispatch (or anything else) in a card with a background colour or `box-shadow`. Hairlines and whitespace do that work.
 - **Don't** introduce a second typeface. Fraunces is the only family. If a role seems to need a different one, change the role.
 - **Don't** introduce a second chromatic accent. Late Edition Navy is the only voice. On Air Green is structurally exempt because it carries pipeline status, not visual weight.
-- **Don't** use em dashes (U+2014) in copy. Use commas, colons, semicolons, periods, or parentheses. Also not `--`.
+- **Don't** use em dashes (U+2014) in copy. Use commas, colons, parentheses, or two sentences. Also not `--`.
 - **Don't** use `#000` or `#fff`. Every neutral is tinted toward the NRK blue hue.
 - **Don't** add side-stripe borders (`border-left` greater than 1px as a coloured accent). Per the impeccable absolute bans.
 - **Don't** apply faux-vintage filters, sepia, paper-tear textures, or any other newspaper-pastiche. Editorial gravitas, not costume.
