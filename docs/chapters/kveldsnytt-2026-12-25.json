@@ -1,0 +1,63 @@
+{
+  "version": "1.2.0",
+  "title": "Hva skjer nå?",
+  "author": "NRK",
+  "podcastName": "Kveldsnytt",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "VIGNETT",
+      "img": "https://nrk-od-world-63.akamaized.net/open/ps/nnfa/nnfa23122526/462821c6-7.smil/thumb.jpg?t=26&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 28,
+      "title": "Ukraina",
+      "img": "https://nrk-od-world-63.akamaized.net/open/ps/nnfa/nnfa23122526/462821c6-7.smil/thumb.jpg?t=54&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 131,
+      "title": "Tenåring fengslet",
+      "img": "https://nrk-od-world-63.akamaized.net/open/ps/nnfa/nnfa23122526/462821c6-7.smil/thumb.jpg?t=157&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 150,
+      "title": "Dataangrep",
+      "img": "https://nrk-od-world-63.akamaized.net/open/ps/nnfa/nnfa23122526/462821c6-7.smil/thumb.jpg?t=175&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 176,
+      "title": "Nettpromo",
+      "img": "https://nrk-od-world-63.akamaized.net/open/ps/nnfa/nnfa23122526/462821c6-7.smil/thumb.jpg?t=202&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 190,
+      "title": "Missil over Finland",
+      "img": "https://nrk-od-world-63.akamaized.net/open/ps/nnfa/nnfa23122526/462821c6-7.smil/thumb.jpg?t=215&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 255,
+      "title": "undefined",
+      "img": "https://nrk-od-world-63.akamaized.net/open/ps/nnfa/nnfa23122526/462821c6-7.smil/thumb.jpg?t=280&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 352,
+      "title": "Sonja støtte",
+      "img": "https://nrk-od-world-63.akamaized.net/open/ps/nnfa/nnfa23122526/462821c6-7.smil/thumb.jpg?t=378&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 514,
+      "title": "Gudstjeneste på grensen",
+      "img": "https://nrk-od-world-63.akamaized.net/open/ps/nnfa/nnfa23122526/462821c6-7.smil/thumb.jpg?t=539&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 616,
+      "title": "Været Kveldsnytt",
+      "img": "https://nrk-od-world-63.akamaized.net/open/ps/nnfa/nnfa23122526/462821c6-7.smil/thumb.jpg?t=641&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 681,
+      "title": "AVSLUTT",
+      "img": "https://nrk-od-world-63.akamaized.net/open/ps/nnfa/nnfa23122526/462821c6-7.smil/thumb.jpg?t=707&scale=1920x1080&v=high"
+    }
+  ]
+}

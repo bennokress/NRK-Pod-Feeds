@@ -1,0 +1,68 @@
+{
+  "version": "1.2.0",
+  "title": "Gudstjeneste på grensen",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen 21",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Dagsrevyen 21",
+      "img": "https://nrk-od-world-00.akamaized.net/open/ps/nnfa/nnfa21122526/ad540a7e-7.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 27,
+      "title": "Tenåring fengslet",
+      "img": "https://nrk-od-world-00.akamaized.net/open/ps/nnfa/nnfa21122526/ad540a7e-7.smil/thumb.jpg?t=53&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 44,
+      "title": "Gjest:",
+      "img": "https://nrk-od-world-00.akamaized.net/open/ps/nnfa/nnfa21122526/ad540a7e-7.smil/thumb.jpg?t=70&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 142,
+      "title": "Dataangrep",
+      "img": "https://nrk-od-world-00.akamaized.net/open/ps/nnfa/nnfa21122526/ad540a7e-7.smil/thumb.jpg?t=167&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 169,
+      "title": "Brann Oslo",
+      "img": "https://nrk-od-world-00.akamaized.net/open/ps/nnfa/nnfa21122526/ad540a7e-7.smil/thumb.jpg?t=195&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 224,
+      "title": "Flere busskur i Stavanger ramponert",
+      "img": "https://nrk-od-world-00.akamaized.net/open/ps/nnfa/nnfa21122526/ad540a7e-7.smil/thumb.jpg?t=249&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 303,
+      "title": "Missil over Finland",
+      "img": "https://nrk-od-world-00.akamaized.net/open/ps/nnfa/nnfa21122526/ad540a7e-7.smil/thumb.jpg?t=328&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 353,
+      "title": "Kong Charles",
+      "img": "https://nrk-od-world-00.akamaized.net/open/ps/nnfa/nnfa21122526/ad540a7e-7.smil/thumb.jpg?t=379&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 387,
+      "title": "Nettpromo",
+      "img": "https://nrk-od-world-00.akamaized.net/open/ps/nnfa/nnfa21122526/ad540a7e-7.smil/thumb.jpg?t=413&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 403,
+      "title": "Gudstjeneste på grensen",
+      "img": "https://nrk-od-world-00.akamaized.net/open/ps/nnfa/nnfa21122526/ad540a7e-7.smil/thumb.jpg?t=428&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 507,
+      "title": "Været Kveldsnytt",
+      "img": "https://nrk-od-world-00.akamaized.net/open/ps/nnfa/nnfa21122526/ad540a7e-7.smil/thumb.jpg?t=532&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 573,
+      "title": "AVSLUTT",
+      "img": "https://nrk-od-world-00.akamaized.net/open/ps/nnfa/nnfa21122526/ad540a7e-7.smil/thumb.jpg?t=592.6&scale=1920x1080&v=high"
+    }
+  ]
+}
