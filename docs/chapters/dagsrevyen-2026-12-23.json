@@ -1,0 +1,98 @@
+{
+  "version": "1.2.0",
+  "title": "Verdens barskeste mann",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen",
+  "chapters": [
+    {
+      "startTime": 7,
+      "title": "Dagsrevyen",
+      "img": "https://nrk-od-world-89.akamaized.net/open/ps/nnfa/nnfa19122326/d7d6d5f4-5.smil/thumb.jpg?t=33&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 72,
+      "title": "Betew-drapet",
+      "img": "https://nrk-od-world-89.akamaized.net/open/ps/nnfa/nnfa19122326/d7d6d5f4-5.smil/thumb.jpg?t=97&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 237,
+      "title": "Nyhetsmeldinger",
+      "img": "https://nrk-od-world-89.akamaized.net/open/ps/nnfa/nnfa19122326/d7d6d5f4-5.smil/thumb.jpg?t=263&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 288,
+      "title": "Clint Eastwood",
+      "img": "https://nrk-od-world-89.akamaized.net/open/ps/nnfa/nnfa19122326/d7d6d5f4-5.smil/thumb.jpg?t=314&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 419,
+      "title": "Direkte Washington",
+      "img": "https://nrk-od-world-89.akamaized.net/open/ps/nnfa/nnfa19122326/d7d6d5f4-5.smil/thumb.jpg?t=445&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 497,
+      "title": "Direkte Trondheim",
+      "img": "https://nrk-od-world-89.akamaized.net/open/ps/nnfa/nnfa19122326/d7d6d5f4-5.smil/thumb.jpg?t=522&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 611,
+      "title": "Utenriksnyheter",
+      "img": "https://nrk-od-world-89.akamaized.net/open/ps/nnfa/nnfa19122326/d7d6d5f4-5.smil/thumb.jpg?t=637&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 721,
+      "title": "Før våpenhvile",
+      "img": "https://nrk-od-world-89.akamaized.net/open/ps/nnfa/nnfa19122326/d7d6d5f4-5.smil/thumb.jpg?t=747&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 838,
+      "title": "Nytt fra Norge",
+      "img": "https://nrk-od-world-89.akamaized.net/open/ps/nnfa/nnfa19122326/d7d6d5f4-5.smil/thumb.jpg?t=863&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 952,
+      "title": "Kulturnytt",
+      "img": "https://nrk-od-world-89.akamaized.net/open/ps/nnfa/nnfa19122326/d7d6d5f4-5.smil/thumb.jpg?t=977&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1055,
+      "title": "Juleinnspurt",
+      "img": "https://nrk-od-world-89.akamaized.net/open/ps/nnfa/nnfa19122326/d7d6d5f4-5.smil/thumb.jpg?t=1080&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1151,
+      "title": "Jul sykehus",
+      "img": "https://nrk-od-world-89.akamaized.net/open/ps/nnfa/nnfa19122326/d7d6d5f4-5.smil/thumb.jpg?t=1176&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1171,
+      "title": "Direkte Oslo",
+      "img": "https://nrk-od-world-89.akamaized.net/open/ps/nnfa/nnfa19122326/d7d6d5f4-5.smil/thumb.jpg?t=1196&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1269,
+      "title": "Julepynt",
+      "img": "https://nrk-od-world-89.akamaized.net/open/ps/nnfa/nnfa19122326/d7d6d5f4-5.smil/thumb.jpg?t=1294&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1404,
+      "title": "Sporten",
+      "img": "https://nrk-od-world-89.akamaized.net/open/ps/nnfa/nnfa19122326/d7d6d5f4-5.smil/thumb.jpg?t=1429&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1409,
+      "title": "Alpint",
+      "img": "https://nrk-od-world-89.akamaized.net/open/ps/nnfa/nnfa19122326/d7d6d5f4-5.smil/thumb.jpg?t=1434&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1473,
+      "title": "Ny laktatmåling",
+      "img": "https://nrk-od-world-89.akamaized.net/open/ps/nnfa/nnfa19122326/d7d6d5f4-5.smil/thumb.jpg?t=1499&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1583,
+      "title": "Værmelding",
+      "img": "https://nrk-od-world-89.akamaized.net/open/ps/nnfa/nnfa19122326/d7d6d5f4-5.smil/thumb.jpg?t=1609&scale=1920x1080&v=high"
+    }
+  ]
+}

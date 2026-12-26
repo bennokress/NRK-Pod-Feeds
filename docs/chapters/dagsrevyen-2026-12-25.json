@@ -1,0 +1,88 @@
+{
+  "version": "1.2.0",
+  "title": "Et stort, stort savn",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen",
+  "chapters": [
+    {
+      "startTime": 7,
+      "title": "Dagsrevyen",
+      "img": "https://nrk-od-world-37.akamaized.net/open/ps/nnfa/nnfa19122526/b4afc2b8-15.smil/thumb.jpg?t=33&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 61,
+      "title": "Missil Finland",
+      "img": "https://nrk-od-world-37.akamaized.net/open/ps/nnfa/nnfa19122526/b4afc2b8-15.smil/thumb.jpg?t=86&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 178,
+      "title": "Direkte Stockholm",
+      "img": "https://nrk-od-world-37.akamaized.net/open/ps/nnfa/nnfa19122526/b4afc2b8-15.smil/thumb.jpg?t=204&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 315,
+      "title": "Kongehuset",
+      "img": "https://nrk-od-world-37.akamaized.net/open/ps/nnfa/nnfa19122526/b4afc2b8-15.smil/thumb.jpg?t=341&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 482,
+      "title": "Gjest Harald Stanghelle",
+      "img": "https://nrk-od-world-37.akamaized.net/open/ps/nnfa/nnfa19122526/b4afc2b8-15.smil/thumb.jpg?t=507&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 614,
+      "title": "Jul i verden",
+      "img": "https://nrk-od-world-37.akamaized.net/open/ps/nnfa/nnfa19122526/b4afc2b8-15.smil/thumb.jpg?t=640&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 812,
+      "title": "Dataangrep",
+      "img": "https://nrk-od-world-37.akamaized.net/open/ps/nnfa/nnfa19122526/b4afc2b8-15.smil/thumb.jpg?t=838&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 854,
+      "title": "Hærverk i Rogaland",
+      "img": "https://nrk-od-world-37.akamaized.net/open/ps/nnfa/nnfa19122526/b4afc2b8-15.smil/thumb.jpg?t=879&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 934,
+      "title": "Turister med behov",
+      "img": "https://nrk-od-world-37.akamaized.net/open/ps/nnfa/nnfa19122526/b4afc2b8-15.smil/thumb.jpg?t=959&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1093,
+      "title": "Analogt øker",
+      "img": "https://nrk-od-world-37.akamaized.net/open/ps/nnfa/nnfa19122526/b4afc2b8-15.smil/thumb.jpg?t=1119&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1197,
+      "title": "Første juledag",
+      "img": "https://nrk-od-world-37.akamaized.net/open/ps/nnfa/nnfa19122526/b4afc2b8-15.smil/thumb.jpg?t=1223&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1298,
+      "title": "God eller gledelig jul",
+      "img": "https://nrk-od-world-37.akamaized.net/open/ps/nnfa/nnfa19122526/b4afc2b8-15.smil/thumb.jpg?t=1324&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1390,
+      "title": "Savnede julepakker",
+      "img": "https://nrk-od-world-37.akamaized.net/open/ps/nnfa/nnfa19122526/b4afc2b8-15.smil/thumb.jpg?t=1416&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1497,
+      "title": "VM sjakk",
+      "img": "https://nrk-od-world-37.akamaized.net/open/ps/nnfa/nnfa19122526/b4afc2b8-15.smil/thumb.jpg?t=1523&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1542,
+      "title": "Direkte: Istanbul",
+      "img": "https://nrk-od-world-37.akamaized.net/open/ps/nnfa/nnfa19122526/b4afc2b8-15.smil/thumb.jpg?t=1567&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1642,
+      "title": "Værmelding",
+      "img": "https://nrk-od-world-37.akamaized.net/open/ps/nnfa/nnfa19122526/b4afc2b8-15.smil/thumb.jpg?t=1668&scale=1920x1080&v=high"
+    }
+  ]
+}
