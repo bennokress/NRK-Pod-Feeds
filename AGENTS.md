@@ -4,9 +4,9 @@ This file provides guidance to coding agents such as Claude Code when working wi
 
 ## Project Overview
 
-NRK Dagsrevyen Video Podcasts: an automated RSS video feed generator for NRK's flagship news programme. Publishes Podcasting 2.0 video feeds (HLS) for Dagsrevyen (19:00) and Dagsrevyen 21 (21:00). Feeds are generated hourly via GitHub Actions and served from `docs/` via GitHub Pages at <https://bennokress.github.io/NRK-Pod-Feeds/>.
+NRK News Video Podcasts: an automated RSS video feed generator for NRK's news programmes. Publishes Podcasting 2.0 video feeds (HLS) for Dagsrevyen, Dagsrevyen 21, Dagsnytt 18, Kveldsnytt and Nyhetsmorgen. Feeds are generated hourly via GitHub Actions and served from `docs/` via GitHub Pages at <https://bennokress.github.io/NRK-Pod-Feeds/>.
 
-The pipeline is generic and could handle any NRK TV series, but `tv_programs.json` intentionally ships only the two Dagsrevyen variants.
+The pipeline is generic and could handle any NRK TV series, but `tv_programs.json` intentionally ships only these five news programmes.
 
 The main `dagsrevyen` feed is geo-aware: when the regular 19:00 instalment is geo-blocked outside Norway (`usageRights.geoBlock.isGeoBlocked == true`), the same-day instalment from `dagsrevyen-for-utlandet` is substituted automatically so the feed stays playable from any region. The mapping lives in `GEO_FALLBACK_SERIES` in `generate_video_feeds.py`.
 
@@ -44,8 +44,8 @@ python3 generate_video_feeds.py
 
 - `docs/rss/video/{series_id}.xml`: Generated RSS feeds (the public subscription URLs)
 - `docs/chapters/{series_id}-{YYYY-MM-DD}.json`: Per-episode chapter JSON (referenced via jsDelivr)
-- `docs/index.html`: Static feed page (no JS data files needed; the two feeds are hardcoded)
-- `docs/assets/images/{series_id}.jpg`: Square channel cover (1920×1920); falls back to NRK's 16:9 image if missing
+- `docs/index.html`: Static feed page (no JS data files needed, the five feeds are hardcoded)
+- `docs/assets/images/{series_id}-square.png`: Square channel cover (1440×1440), falls back to NRK's 16:9 image if missing
 
 ### TV Programs Configuration (tv_programs.json)
 
