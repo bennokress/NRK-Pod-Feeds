@@ -3,7 +3,9 @@
     "mode": "conventional"
   },
   "build": [],
-  "test": [],
+  "test": [
+    { "command": "venv/bin/python -m pytest -q" }
+  ],
   "lint": false,
   "branching": {
     "work": "feature",

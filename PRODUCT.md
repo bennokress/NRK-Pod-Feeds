@@ -12,7 +12,7 @@ The job-to-be-done is small and recurring: get a feed into a podcast player with
 
 ## Product Purpose
 
-A static landing page for three unofficial NRK Dagsrevyen video-podcast RSS feeds (main 19:00 edition, late 21:00 edition, international edition viewable outside Norway and the EU). The actual feeds are generated hourly by a GitHub Actions workflow in the same repository and served from `docs/rss/video/` via GitHub Pages.
+A static landing page for five unofficial video-podcast RSS feeds of NRK's news programmes: Dagsrevyen (main edition), Dagsrevyen 21 (late edition), Dagsnytt 18 (debate), Kveldsnytt (late night) and Nyhetsmorgen (morning). The actual feeds are generated hourly by a GitHub Actions workflow in the same repository and served from `docs/rss/video/` via GitHub Pages. The page also plays the latest episode of each feed in place.
 
 The page is the public face of the project. It is not a product to grow, monetise, or onboard a wider audience to. Success looks like: the maintainer enjoys looking at it, subscribing is one click, and the disclaimer is honest enough that nobody mistakes it for an official NRK property.
 
