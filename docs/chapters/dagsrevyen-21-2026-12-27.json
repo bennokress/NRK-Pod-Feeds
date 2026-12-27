@@ -1,0 +1,63 @@
+{
+  "version": "1.2.0",
+  "title": "Pillebruk fører til alvorlige ulykker",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen 21",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Dagsrevyen 21",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa21122726/9035614a-8.smil/thumb.jpg?t=26&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 37,
+      "title": "Presidentvalg i Serbia",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa21122726/9035614a-8.smil/thumb.jpg?t=63&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 127,
+      "title": "Cuba",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa21122726/9035614a-8.smil/thumb.jpg?t=152&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 196,
+      "title": "Missil-åsted åpnet",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa21122726/9035614a-8.smil/thumb.jpg?t=222&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 218,
+      "title": "Bilkjøring rus",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa21122726/9035614a-8.smil/thumb.jpg?t=243&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 324,
+      "title": "Libanon",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa21122726/9035614a-8.smil/thumb.jpg?t=350&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 390,
+      "title": "Romfart",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa21122726/9035614a-8.smil/thumb.jpg?t=415&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 419,
+      "title": "Manchester United - Nottingham Forest",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa21122726/9035614a-8.smil/thumb.jpg?t=445&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 469,
+      "title": "Dart-seier",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa21122726/9035614a-8.smil/thumb.jpg?t=495&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 500,
+      "title": "Været",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa21122726/9035614a-8.smil/thumb.jpg?t=525&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 555,
+      "title": "AVSLUTT",
+      "img": "https://nrk-od-world-49.akamaized.net/open/ps/nnfa/nnfa21122726/9035614a-8.smil/thumb.jpg?t=574.72&scale=1920x1080&v=high"
+    }
+  ]
+}
