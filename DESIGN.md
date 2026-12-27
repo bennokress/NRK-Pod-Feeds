@@ -189,8 +189,8 @@ Two-column grid, `auto 1fr` with a `2rem` gap. Cover left (320×180, 16:9), body
 - **Mobile (`max-width: 620px`):** stacks to single column, cover spans full width at 16:9 with no max-width cap.
 
 ### Cover player
-The whole cover is a button that plays the latest episode of its feed in place.
-- **Ribbon:** a Late Edition Navy strip along the bottom edge with a `›` chevron and "Play latest episode" in the Label role. Hidden at rest, slides up over 350ms on hover, on focus and while loading.
+The whole cover is a button that plays the latest episode of its feed in place. Two pieces deviate from the rules in section 6: the frosted disc from the glassmorphism ban, the disc and the close button from the text-affordance rule. This describes the page as it is. The rules stay in force and the player is no model for new elements.
+- **Ribbon:** a Late Edition Navy strip along the bottom edge with a `›` chevron and "Play latest episode" in the Label role. Once the feed is read, "latest" becomes "today's" or "yesterday's" where the publication date fits. Hidden at rest, slides up over 350ms on hover, on focus and while loading.
 - **Touch (`hover: none`):** a centred 56px disc with a play triangle replaces the ribbon, because touch has no hover. Its background is the page colour at 20% opacity with a 12px blur. It is the only frosted element on the page.
 - **Playing:** a video of the same size replaces the cover, one at a time. A 28px close button (Late Edition Navy, `3px` radius) sits in the top right corner, shown on hover and focus, and always on touch.
 - **Error:** an italic message on Late Edition Navy fills the same area.
