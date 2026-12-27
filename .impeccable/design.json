@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "generatedAt": "2026-05-10T00:00:00Z",
-  "title": "Design System: NRK Dagsrevyen Video Podcasts",
+  "title": "Design System: NRK News Video Podcasts",
   "extensions": {
     "colorMeta": {
       "newsprint-blue": {
@@ -60,7 +60,7 @@
       },
       "headline": {
         "displayName": "Headline",
-        "purpose": "Each dispatch's title. Same size across all three, never larger than the masthead floor."
+        "purpose": "Each dispatch's title. Same size across all five, never larger than the masthead floor."
       },
       "title": {
         "displayName": "Title",
@@ -72,11 +72,11 @@
       },
       "label": {
         "displayName": "Label",
-        "purpose": "Meta-bar date and status, dispatch category labels. Always small-caps via font-variant-caps."
+        "purpose": "Meta-bar date and status, dispatch category labels, play ribbon on a cover. Always small-caps via font-variant-caps."
       },
       "byline": {
         "displayName": "Byline",
-        "purpose": "Italic descriptive line under each dispatch title (Main edition · weeknights at 7pm)."
+        "purpose": "Italic descriptive line under each dispatch title (Late night edition · daily at 11pm)."
       }
     },
     "shadows": [
@@ -90,12 +90,12 @@
       {
         "name": "ease-out-quint",
         "value": "cubic-bezier(0.2, 0.8, 0.2, 1)",
-        "purpose": "Cover hover scale + filter transition (500ms), toast slide-in (220ms)."
+        "purpose": "Cover hover scale (500ms), play ribbon slide-in (350ms), toast slide-in (220ms)."
       },
       {
         "name": "ease-default",
         "value": "ease",
-        "purpose": "Color and underline-color transitions on actions and dot (150ms)."
+        "purpose": "Color and underline-color transitions on actions and links (150ms), cover filter (300ms)."
       }
     ],
     "breakpoints": [
@@ -129,15 +129,15 @@
       "refersTo": "rule-hairline",
       "description": "1px soft horizontal rule between dispatches. Quietly visible, never dominant.",
       "html": "<hr class=\"ds-rule\">",
-      "css": ".ds-rule { border: none; border-top: 1px solid #b2cff5; margin: 3.5rem 0; }"
+      "css": ".ds-rule { border: none; border-top: 1px solid #b2cff5; margin: 2rem 0; }"
     },
     {
       "name": "Thick Rule",
       "kind": "custom",
       "refersTo": "rule-thick",
-      "description": "3px Press Ink rule that bookends the dispatch list (above the first, below the last).",
+      "description": "Press Ink rule that bookends the dispatch list: 3px above the first, 2px below the last. 3.5rem margin on the cover side, 2rem on the text side. Shown here: the upper one.",
       "html": "<hr class=\"ds-rule ds-rule--thick\">",
-      "css": ".ds-rule { border: none; margin: 3.5rem 0; } .ds-rule--thick { border-top: 3px solid #0a2343; }"
+      "css": ".ds-rule { border: none; margin: 2rem 0 3.5rem; } .ds-rule--thick { border-top: 3px solid #0a2343; }"
     },
     {
       "name": "Dispatch Title",
@@ -166,13 +166,13 @@
   ],
   "narrative": {
     "northStar": "The Late Edition",
-    "overview": "A weekend newspaper masthead for three video feeds. The page evokes the colophon of a national broadcaster's late edition: quiet, editorially confident, Norwegian-public-service in its restraint. Fraunces variable serif carries everything from the hero italic through the small-caps labels. NRK's own core-blue tokens carry the colour. There is no marketing energy: no pill buttons, no gradients, no surfaces, no urgency.",
+    "overview": "A weekend newspaper masthead for five video feeds: Dagsrevyen, Dagsrevyen 21, Dagsnytt 18, Kveldsnytt and Nyhetsmorgen. The page evokes the colophon of a national broadcaster's late edition: quiet, editorially confident, Norwegian-public-service in its restraint. Fraunces variable serif carries everything from the hero italic through the small-caps labels. NRK's own core-blue tokens carry the colour. There is no marketing energy: no pill buttons, no gradients, no surfaces, no urgency.",
     "keyCharacteristics": [
       "A single typographic family (Fraunces variable) doing every job",
       "A single chromatic commitment (NRK core-blue scale)",
       "Hairline rules and whitespace as the only structural devices, no cards, no surfaces",
       "Light and dark themes, both editorial, dark mode is not the default",
-      "Three identical dispatch rows treated as one repeating editorial block, separated by hairlines"
+      "Five identical dispatch rows treated as one repeating editorial block, separated by hairlines"
     ],
     "rules": [
       {
@@ -207,7 +207,7 @@
       "Do separate sections with hairline rules, not surfaces. The page has zero box-shadow on any structural element.",
       "Do anchor the masthead-floor and dispatch-title to the same CSS variable (--podcast-title-size). The relationship is the design.",
       "Do keep all interactions text-affordances. The chevron and the underline-on-hover are the entire visual vocabulary for 'this is clickable'.",
-      "Do write Norwegian small-caps category labels (Hovedsending, Senkveldssending, Internasjonal utgave) where the content carries them. The bilingual surface is a feature."
+      "Do write Norwegian small-caps category labels (Hovedsending, Senkveldssending, Debattsending, Nattsending, Morgensending) where the content carries them. The bilingual surface is a feature."
     ],
     "donts": [
       "Don't use pill buttons, drop-shadows, gradient backgrounds, or any SaaS-Dashboard / Vercel-Template visual cues. PRODUCT.md rejects this look explicitly.",

@@ -1,6 +1,6 @@
 ---
-name: NRK Dagsrevyen Video Podcasts
-description: Editorial landing for three unofficial NRK Dagsrevyen video-podcast feeds.
+name: NRK News Video Podcasts
+description: Editorial landing for five unofficial NRK news video-podcast feeds.
 colors:
   newsprint-blue: "#eef5ff"
   press-ink: "#0a2343"
@@ -87,13 +87,13 @@ components:
     size: "0.5em"
 ---
 
-# Design System: NRK Dagsrevyen Video Podcasts
+# Design System: NRK News Video Podcasts
 
 ## 1. Overview
 
 **Creative North Star: "The Late Edition"**
 
-A weekend newspaper masthead for three video feeds. The page evokes the colophon of a national broadcaster's late edition: quiet, editorially confident, Norwegian-public-service in its restraint. Fraunces variable serif carries everything from the hero italic through the small-caps labels. NRK's own `core-blue` tokens carry the colour. There is no marketing energy: no pill buttons, no gradients, no surfaces, no urgency.
+A weekend newspaper masthead for five video feeds: Dagsrevyen, Dagsrevyen 21, Dagsnytt 18, Kveldsnytt and Nyhetsmorgen. The page evokes the colophon of a national broadcaster's late edition: quiet, editorially confident, Norwegian-public-service in its restraint. Fraunces variable serif carries everything from the hero italic through the small-caps labels. NRK's own `core-blue` tokens carry the colour. There is no marketing energy: no pill buttons, no gradients, no surfaces, no urgency.
 
 What this system rejects, lifted directly from PRODUCT.md: SaaS-Dashboard / Vercel-Template-Look (pill buttons with drop-shadows, identical icon-heading-text card grids, gradient hero, system-font defaults), AI-Slop Landing pages (cyan/purple gradients, glow effects, gradient text headlines, glassmorphism), and Tech-Bro personal sites (mono-font everywhere, neon-on-dark, ASCII decorations). The newspaper idiom is welcome only when treated seriously, no faux-vintage filters, sepia textures, or paper-tear pastiche.
 
@@ -102,15 +102,15 @@ What this system rejects, lifted directly from PRODUCT.md: SaaS-Dashboard / Verc
 - A single chromatic commitment (NRK `core-blue` scale)
 - Hairline rules and whitespace as the only structural devices, no cards, no surfaces
 - Light and dark themes, both editorial, dark mode is not the default
-- Three identical dispatch rows treated as one repeating editorial block, separated by hairlines
+- Five identical dispatch rows treated as one repeating editorial block, separated by hairlines
 
 ## 2. Colors
 
 A two-axis palette: Late Edition Navy as the singular accent, NRK's neutral blues as the surface and rule system. Greens appear only at the pixel scale (one status dot).
 
 ### Primary
-- **Late Edition Navy** (`#114f9d`): the working colour of the system. Date stamp in the meta-bar, every category label (Hovedsending, Senkveldssending, Internasjonal utgave), the primary action's resting text. Carries the entire chromatic load.
-- **Pressroom Indigo** (`#073b84`): one step deeper in the NRK scale. Hover state of the primary action only.
+- **Late Edition Navy** (`#114f9d`): the working colour of the system. Date stamp in the meta-bar, every category label (Hovedsending, Senkveldssending, Debattsending, Nattsending, Morgensending), the primary action's resting text, and the player pieces on a cover (play ribbon, close button, error panel). Carries the entire chromatic load.
+- **Pressroom Indigo** (`#073b84`): one step deeper in the NRK scale. Hover state of the primary action and of the player's close button only.
 
 ### Tertiary
 - **On Air Green** (`#37b359`): the only non-blue chromatic in the system. A single 0.5em status dot in the meta-bar, surrounded by a 25%-opacity halo. Appears nowhere else.
@@ -136,15 +136,15 @@ A mirror, not a darkening: the same NRK blue scale, inverted positions. Backgrou
 **Label font:** Same Fraunces, rendered with `font-variant-caps: all-small-caps` and tracking.
 **Mono font:** None.
 
-**Character:** A single voice across every type role. Variable axes do the work that font pairing usually does, `opsz: 144` and `SOFT: 100` give the masthead its display weight, `opsz: 9` flattens the small-caps labels into utility type. The italic axis makes "Dagsrevyen" feel like a wordmark.
+**Character:** A single voice across every type role. Variable axes do the work that font pairing usually does, `opsz: 144` and `SOFT: 100` give the masthead its display weight, `opsz: 9` flattens the small-caps labels into utility type. The italic axis makes "Nyheter" feel like a wordmark.
 
 ### Hierarchy
-- **Display** (Fraunces 400 italic + 500, `clamp(2.75rem, 9.5vw, 5.75rem)`, line-height 0.95, letter-spacing -0.025em, opsz 144, SOFT 60-100): the masthead "Dagsrevyen, on demand." Wraps between the two spans below ~600px viewport, never inside "on demand." (`white-space: nowrap`). Floor locks to the `--podcast-title-size` token.
-- **Headline** (Fraunces 500 italic, `2.75rem` fixed, line-height 1, letter-spacing -0.018em, opsz 72, SOFT 60): each dispatch's title. Same size across all three dispatches. Anchored to `--podcast-title-size` so it can never grow larger than the masthead's floor.
+- **Display** (Fraunces 400 italic + 500, `clamp(2.75rem, 9.5vw, 5.75rem)`, line-height 0.95, letter-spacing -0.025em, opsz 144, SOFT 60-100): the masthead "Nyheter, on demand." Wraps between the two spans when they no longer fit on one line, never inside "on demand." (`white-space: nowrap`). Floor locks to the `--podcast-title-size` token.
+- **Headline** (Fraunces 500 italic, `2.75rem` fixed, line-height 1, letter-spacing -0.018em, opsz 72, SOFT 60): each dispatch's title. Same size across all five dispatches. Anchored to `--podcast-title-size` so it can never grow larger than the masthead's floor.
 - **Title** (Fraunces 400, `clamp(1.05rem, 1.6vw, 1.18rem)`, line-height 1.5, opsz 16): the masthead deck, the single paragraph below the hero.
 - **Body** (Fraunces 400, `1rem`, line-height 1.55, opsz 14, SOFT 30): the colophon paragraphs. Default for prose.
-- **Label** (Fraunces 600 small-caps, `0.78rem`, line-height 1.55, letter-spacing 0.12em, opsz 9): meta-bar date and status, dispatch category labels (Hovedsending et al.). Always uppercase via small-caps, never via `text-transform: uppercase`.
-- **Byline** (Fraunces 400 italic, `0.98rem`, line-height 1.55, opsz 12, color Marginal Gray): the small descriptive line under each dispatch title (Main edition · weeknights at 7pm).
+- **Label** (Fraunces 600 small-caps, `0.78rem`, line-height 1.55, letter-spacing 0.12em, opsz 9): meta-bar date and status, dispatch category labels (Hovedsending et al.), the play ribbon on a cover. Always uppercase via small-caps, never via `text-transform: uppercase`.
+- **Byline** (Fraunces 400 italic, `0.98rem`, line-height 1.55, opsz 12, color Marginal Gray): the small descriptive line under each dispatch title (Late night edition · daily at 11pm).
 
 ### Named Rules
 **The Title-Floor Rule.** The masthead title and every podcast title are bound to the same CSS variable, `--podcast-title-size`. The masthead's `clamp` floor IS the podcast titles' fixed size. The page title can never visually shrink below the podcast titles below it.
@@ -163,20 +163,37 @@ The system is **flat by intent.** No cards, no surfaces, no `box-shadow` on any 
 
 ## 5. Components
 
-The component philosophy in one phrase: **refined and restrained.** Every interactive element is text plus a chevron, every structural separator is a 1px or 3px line, every container is invisible.
+The component philosophy in one phrase: **refined and restrained.** Subscribe and Copy are text plus a chevron, the cover is the play button, every structural separator is a plain line, every container is invisible.
 
 ### Masthead
 The page's identity. Italic + roman pair on one line at desktop, stacked at narrow viewports. **Type:** Display role (clamp 2.75-5.75rem). **Wrap:** between the two spans only, never inside "on demand." (`white-space: nowrap` on each span).
 
 ### Hairline Rule
-- **Soft** (`hr.rule`): 1px Hairline Blue, 3.5rem (`--s-5`) margin top and bottom. Used between dispatches.
-- **Thick** (`hr.rule.rule--thick`): 3px Press Ink, same 3.5rem margins. Bookends the dispatch list (above the first, below the last). Symmetrical: same spacing relationship to neighbours on both sides.
+- **Soft** (`hr.rule`): 1px Hairline Blue, 2rem (`--s-4`) margin top and bottom. Used between dispatches.
+- **Thick** (`hr.rule.rule--thick`): Press Ink, 3px above the first dispatch and 2px below the last. Bookends the dispatch list. The margin is 3.5rem (`--s-5`) on the side of a cover and 2rem (`--s-4`) on the side of text, which evens out the leading that text brings along.
 
 ### Dispatch
-Three identical rows, no lead/sub distinction. Two-column grid, `auto 1fr` with a `2rem` gap. Cover left (320×180, 16:9), body right.
-- **Cover:** `object-fit: cover` over the Cover Wash placeholder. Subtle `saturate(0.92) contrast(1.02)` filter at rest, lifts to `1.05/1.05` plus a `1.025` scale on hover. Hover transition is `cubic-bezier(0.2, 0.8, 0.2, 1)`, 500ms.
+Five identical rows, no lead/sub distinction, in this order:
+
+| Title | Category label |
+|---|---|
+| Dagsrevyen | Hovedsending |
+| Dagsrevyen 21 | Senkveldssending |
+| Dagsnytt 18 | Debattsending |
+| Kveldsnytt | Nattsending |
+| Nyhetsmorgen | Morgensending |
+
+Two-column grid, `auto 1fr` with a `2rem` gap. Cover left (320×180, 16:9), body right.
+- **Cover:** `object-fit: cover` over the Cover Wash placeholder. Subtle `saturate(0.92) contrast(1.02)` filter at rest, lifts to `1.05/1.05` plus a `1.025` scale on hover. The scale runs 500ms on `cubic-bezier(0.2, 0.8, 0.2, 1)`, the filter 300ms on `ease`.
 - **Body:** category label, title, byline, action row.
 - **Mobile (`max-width: 620px`):** stacks to single column, cover spans full width at 16:9 with no max-width cap.
+
+### Cover player
+The whole cover is a button that plays the latest episode of its feed in place.
+- **Ribbon:** a Late Edition Navy strip along the bottom edge with a `›` chevron and "Play latest episode" in the Label role. Hidden at rest, slides up over 350ms on hover, on focus and while loading.
+- **Touch (`hover: none`):** a centred 56px disc with a play triangle replaces the ribbon, because touch has no hover. Its background is the page colour at 20% opacity with a 12px blur. It is the only frosted element on the page.
+- **Playing:** a video of the same size replaces the cover, one at a time. A 28px close button (Late Edition Navy, `3px` radius) sits in the top right corner, shown on hover and focus, and always on touch.
+- **Error:** an italic message on Late Edition Navy fills the same area.
 
 ### Action (Subscribe / Copy)
 Refined and restrained. Both actions are inline-flex with a leading `›` chevron, the text label, no icon. The chevron carries the affordance.
@@ -192,10 +209,10 @@ Refined and restrained. Both actions are inline-flex with a leading `›` chevro
 Top-of-page strip with date (left, Late Edition Navy) and status (right, Marginal Gray with On Air Green dot). `display: flex`, `justify-content: space-between`, baseline-aligned. Bottom-bordered with a 1px Hairline Blue. Label-role typography throughout (small-caps, tracked).
 
 ### Colophon
-Footer paragraph stack, no max-width, uses the full container. Three `<p>` blocks: italic primary line about format, attribution paragraph (with two GitHub links), small-caps fineprint about copyright. No cards, no separator besides the thick rule above.
+Footer paragraph stack, no max-width, uses the full container. Three `<p>` blocks: italic primary line about format, attribution paragraph (with two GitHub links), italic fineprint about copyright. No cards, no separator besides the thick rule above.
 
 ### Toast
-Fixed-bottom copy-confirmation pill. Background Press Ink, text Newsprint Blue (mode-flipped via `var(--fg)` / `var(--bg)`), italic, `padding: 0.6rem 1.2rem`. Slides up `0.4rem` and fades in over 220ms when triggered. Auto-dismisses after 1.8s. The only floating element on the page.
+Fixed-bottom copy confirmation with square corners. Background Press Ink, text Newsprint Blue (mode-flipped via `var(--fg)` / `var(--bg)`), italic, `padding: 0.6rem 1.2rem`. Slides up `0.4rem` and fades in over 220ms when triggered. Auto-dismisses after 1.8s. The only floating element on the page.
 
 ## 6. Do's and Don'ts
 
@@ -205,7 +222,7 @@ Fixed-bottom copy-confirmation pill. Background Press Ink, text Newsprint Blue (
 - **Do** separate sections with hairline rules, not surfaces. The page has zero `box-shadow` on any structural element.
 - **Do** anchor the masthead-floor and dispatch-title to the same CSS variable (`--podcast-title-size`). The relationship is the design.
 - **Do** keep all interactions text-affordances. The chevron and the underline-on-hover are the entire visual vocabulary for "this is clickable".
-- **Do** write Norwegian small-caps category labels (Hovedsending, Senkveldssending, Internasjonal utgave) where the content carries them. The bilingual surface is a feature.
+- **Do** write Norwegian small-caps category labels (Hovedsending, Senkveldssending, Debattsending, Nattsending, Morgensending) where the content carries them. The bilingual surface is a feature.
 
 ### Don't:
 - **Don't** use pill buttons, drop-shadows, gradient backgrounds, or any SaaS-Dashboard / Vercel-Template visual cues. PRODUCT.md rejects this look explicitly.
