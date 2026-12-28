@@ -1,0 +1,123 @@
+{
+  "version": "1.2.0",
+  "title": "Angrep Cuba",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen",
+  "chapters": [
+    {
+      "startTime": 9,
+      "title": "Dagsrevyen",
+      "img": "https://nrk-od-world-10.akamaized.net/open/ps/nnfa/nnfa19122826/e676026e-7.smil/thumb.jpg?t=35&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 74,
+      "title": "Direkte fra USA",
+      "img": "https://nrk-od-world-10.akamaized.net/open/ps/nnfa/nnfa19122826/e676026e-7.smil/thumb.jpg?t=100&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 121,
+      "title": "Cuba angrepet",
+      "img": "https://nrk-od-world-10.akamaized.net/open/ps/nnfa/nnfa19122826/e676026e-7.smil/thumb.jpg?t=147&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 251,
+      "title": "Direkte fra USA",
+      "img": "https://nrk-od-world-10.akamaized.net/open/ps/nnfa/nnfa19122826/e676026e-7.smil/thumb.jpg?t=277&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 380,
+      "title": "Direkte fra Buenos Aires",
+      "img": "https://nrk-od-world-10.akamaized.net/open/ps/nnfa/nnfa19122826/e676026e-7.smil/thumb.jpg?t=406&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 438,
+      "title": "Cuba angrepet",
+      "img": "https://nrk-od-world-10.akamaized.net/open/ps/nnfa/nnfa19122826/e676026e-7.smil/thumb.jpg?t=464&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 554,
+      "title": "Direkte fra Spania",
+      "img": "https://nrk-od-world-10.akamaized.net/open/ps/nnfa/nnfa19122826/e676026e-7.smil/thumb.jpg?t=579&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 736,
+      "title": "Cuba angrepet",
+      "img": "https://nrk-od-world-10.akamaized.net/open/ps/nnfa/nnfa19122826/e676026e-7.smil/thumb.jpg?t=761&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 915,
+      "title": "Cuba økonomi",
+      "img": "https://nrk-od-world-10.akamaized.net/open/ps/nnfa/nnfa19122826/e676026e-7.smil/thumb.jpg?t=940&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1013,
+      "title": "Direkte fra Bergen",
+      "img": "https://nrk-od-world-10.akamaized.net/open/ps/nnfa/nnfa19122826/e676026e-7.smil/thumb.jpg?t=1039&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1236,
+      "title": "Cuba angrepet",
+      "img": "https://nrk-od-world-10.akamaized.net/open/ps/nnfa/nnfa19122826/e676026e-7.smil/thumb.jpg?t=1262&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1349,
+      "title": "Cuba markering",
+      "img": "https://nrk-od-world-10.akamaized.net/open/ps/nnfa/nnfa19122826/e676026e-7.smil/thumb.jpg?t=1375&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1388,
+      "title": "Tenåring terrorsiktet",
+      "img": "https://nrk-od-world-10.akamaized.net/open/ps/nnfa/nnfa19122826/e676026e-7.smil/thumb.jpg?t=1414&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1492,
+      "title": "Nyhetsmeldinger",
+      "img": "https://nrk-od-world-10.akamaized.net/open/ps/nnfa/nnfa19122826/e676026e-7.smil/thumb.jpg?t=1518&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1579,
+      "title": "Utenriksnyheter",
+      "img": "https://nrk-od-world-10.akamaized.net/open/ps/nnfa/nnfa19122826/e676026e-7.smil/thumb.jpg?t=1605&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1685,
+      "title": "Byttedagen",
+      "img": "https://nrk-od-world-10.akamaized.net/open/ps/nnfa/nnfa19122826/e676026e-7.smil/thumb.jpg?t=1711&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1814,
+      "title": "Sporten",
+      "img": "https://nrk-od-world-10.akamaized.net/open/ps/nnfa/nnfa19122826/e676026e-7.smil/thumb.jpg?t=1839&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1819,
+      "title": "Hoppuka historisk",
+      "img": "https://nrk-od-world-10.akamaized.net/open/ps/nnfa/nnfa19122826/e676026e-7.smil/thumb.jpg?t=1845&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1911,
+      "title": "Hurtigsjakk-VM",
+      "img": "https://nrk-od-world-10.akamaized.net/open/ps/nnfa/nnfa19122826/e676026e-7.smil/thumb.jpg?t=1937&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1985,
+      "title": "Alpint",
+      "img": "https://nrk-od-world-10.akamaized.net/open/ps/nnfa/nnfa19122826/e676026e-7.smil/thumb.jpg?t=2011&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2022,
+      "title": "NM-finale",
+      "img": "https://nrk-od-world-10.akamaized.net/open/ps/nnfa/nnfa19122826/e676026e-7.smil/thumb.jpg?t=2047&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2082,
+      "title": "Promo Nyhetsåret tidlig",
+      "img": "https://nrk-od-world-10.akamaized.net/open/ps/nnfa/nnfa19122826/e676026e-7.smil/thumb.jpg?t=2108&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2108,
+      "title": "Værmelding",
+      "img": "https://nrk-od-world-10.akamaized.net/open/ps/nnfa/nnfa19122826/e676026e-7.smil/thumb.jpg?t=2133&scale=1920x1080&v=high"
+    }
+  ]
+}
