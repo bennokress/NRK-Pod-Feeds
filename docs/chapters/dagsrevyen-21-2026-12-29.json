@@ -1,0 +1,63 @@
+{
+  "version": "1.2.0",
+  "title": "Utgått på dato",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen 21",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Dagsrevyen 21",
+      "img": "https://nrk-od-world-97.akamaized.net/open/ps/nnfa/nnfa21122926/e0bd38cd-7.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 25,
+      "title": "Øygarden",
+      "img": "https://nrk-od-world-97.akamaized.net/open/ps/nnfa/nnfa21122926/e0bd38cd-7.smil/thumb.jpg?t=51&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 53,
+      "title": "Cuba",
+      "img": "https://nrk-od-world-97.akamaized.net/open/ps/nnfa/nnfa21122926/e0bd38cd-7.smil/thumb.jpg?t=79&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 167,
+      "title": "Tyskland siktet",
+      "img": "https://nrk-od-world-97.akamaized.net/open/ps/nnfa/nnfa21122926/e0bd38cd-7.smil/thumb.jpg?t=193&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 199,
+      "title": "Honørrabatt",
+      "img": "https://nrk-od-world-97.akamaized.net/open/ps/nnfa/nnfa21122926/e0bd38cd-7.smil/thumb.jpg?t=224&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 310,
+      "title": "Barnehagestreik",
+      "img": "https://nrk-od-world-97.akamaized.net/open/ps/nnfa/nnfa21122926/e0bd38cd-7.smil/thumb.jpg?t=336&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 337,
+      "title": "Seier i Obertsdorf",
+      "img": "https://nrk-od-world-97.akamaized.net/open/ps/nnfa/nnfa21122926/e0bd38cd-7.smil/thumb.jpg?t=363&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 392,
+      "title": "Askim dart",
+      "img": "https://nrk-od-world-97.akamaized.net/open/ps/nnfa/nnfa21122926/e0bd38cd-7.smil/thumb.jpg?t=418&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 432,
+      "title": "Direkte:",
+      "img": "https://nrk-od-world-97.akamaized.net/open/ps/nnfa/nnfa21122926/e0bd38cd-7.smil/thumb.jpg?t=457&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 524,
+      "title": "Været",
+      "img": "https://nrk-od-world-97.akamaized.net/open/ps/nnfa/nnfa21122926/e0bd38cd-7.smil/thumb.jpg?t=549&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 582,
+      "title": "AVSLUTT",
+      "img": "https://nrk-od-world-97.akamaized.net/open/ps/nnfa/nnfa21122926/e0bd38cd-7.smil/thumb.jpg?t=600.67&scale=1920x1080&v=high"
+    }
+  ]
+}

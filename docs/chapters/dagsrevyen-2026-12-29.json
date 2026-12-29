@@ -1,0 +1,93 @@
+{
+  "version": "1.2.0",
+  "title": "Kritikken øker",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Dagsrevyen",
+      "img": "https://nrk-od-world-35.akamaized.net/open/ps/nnfa/nnfa19122926/c1d5bb65-10.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 52,
+      "title": "Cuba etter angrep",
+      "img": "https://nrk-od-world-35.akamaized.net/open/ps/nnfa/nnfa19122926/c1d5bb65-10.smil/thumb.jpg?t=77&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 160,
+      "title": "Direkte: Washington?",
+      "img": "https://nrk-od-world-35.akamaized.net/open/ps/nnfa/nnfa19122926/c1d5bb65-10.smil/thumb.jpg?t=185&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 309,
+      "title": "Ordførere detaljstyring",
+      "img": "https://nrk-od-world-35.akamaized.net/open/ps/nnfa/nnfa19122926/c1d5bb65-10.smil/thumb.jpg?t=334&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 456,
+      "title": "Siktet barn død",
+      "img": "https://nrk-od-world-35.akamaized.net/open/ps/nnfa/nnfa19122926/c1d5bb65-10.smil/thumb.jpg?t=482&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 479,
+      "title": "Barnehagestreiken",
+      "img": "https://nrk-od-world-35.akamaized.net/open/ps/nnfa/nnfa19122926/c1d5bb65-10.smil/thumb.jpg?t=505&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 592,
+      "title": "Regler usunn sjokolade",
+      "img": "https://nrk-od-world-35.akamaized.net/open/ps/nnfa/nnfa19122926/c1d5bb65-10.smil/thumb.jpg?t=618&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 713,
+      "title": "Russland dronefrykt",
+      "img": "https://nrk-od-world-35.akamaized.net/open/ps/nnfa/nnfa19122926/c1d5bb65-10.smil/thumb.jpg?t=739&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 818,
+      "title": "Angrept Ukraina",
+      "img": "https://nrk-od-world-35.akamaized.net/open/ps/nnfa/nnfa19122926/c1d5bb65-10.smil/thumb.jpg?t=843&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 892,
+      "title": "Hjelp til det siste",
+      "img": "https://nrk-od-world-35.akamaized.net/open/ps/nnfa/nnfa19122926/c1d5bb65-10.smil/thumb.jpg?t=917&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1043,
+      "title": "Antarktis",
+      "img": "https://nrk-od-world-35.akamaized.net/open/ps/nnfa/nnfa19122926/c1d5bb65-10.smil/thumb.jpg?t=1068&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1299,
+      "title": "Bergen hval",
+      "img": "https://nrk-od-world-35.akamaized.net/open/ps/nnfa/nnfa19122926/c1d5bb65-10.smil/thumb.jpg?t=1325&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1392,
+      "title": "Sporten",
+      "img": "https://nrk-od-world-35.akamaized.net/open/ps/nnfa/nnfa19122926/c1d5bb65-10.smil/thumb.jpg?t=1417&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1399,
+      "title": "Hoppuka",
+      "img": "https://nrk-od-world-35.akamaized.net/open/ps/nnfa/nnfa19122926/c1d5bb65-10.smil/thumb.jpg?t=1425&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1481,
+      "title": "Sjakk",
+      "img": "https://nrk-od-world-35.akamaized.net/open/ps/nnfa/nnfa19122926/c1d5bb65-10.smil/thumb.jpg?t=1506&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1575,
+      "title": "Værmelding",
+      "img": "https://nrk-od-world-35.akamaized.net/open/ps/nnfa/nnfa19122926/c1d5bb65-10.smil/thumb.jpg?t=1600&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1729,
+      "title": "Promo Nyhetsåret tidlig",
+      "img": "https://nrk-od-world-35.akamaized.net/open/ps/nnfa/nnfa19122926/c1d5bb65-10.smil/thumb.jpg?t=1754&scale=1920x1080&v=high"
+    }
+  ]
+}
