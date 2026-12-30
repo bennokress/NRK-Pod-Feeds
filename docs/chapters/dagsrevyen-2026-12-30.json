@@ -1,0 +1,133 @@
+{
+  "version": "1.2.0",
+  "title": "Verdensmester",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen",
+  "chapters": [
+    {
+      "startTime": 11,
+      "title": "Dagsrevyen",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa19123026/64f09ecb-5.smil/thumb.jpg?t=37&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 59,
+      "title": "Magnus Carlsen",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa19123026/64f09ecb-5.smil/thumb.jpg?t=84&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 71,
+      "title": "Direkte Istanbul",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa19123026/64f09ecb-5.smil/thumb.jpg?t=96&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 153,
+      "title": "Carlsen",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa19123026/64f09ecb-5.smil/thumb.jpg?t=178&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 173,
+      "title": "Utannonsering",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa19123026/64f09ecb-5.smil/thumb.jpg?t=198&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 180,
+      "title": "Død skibakken",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa19123026/64f09ecb-5.smil/thumb.jpg?t=206&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 193,
+      "title": "Direkte Stranda",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa19123026/64f09ecb-5.smil/thumb.jpg?t=218&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 237,
+      "title": "Død skibakken",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa19123026/64f09ecb-5.smil/thumb.jpg?t=263&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 294,
+      "title": "Direkte Stranda",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa19123026/64f09ecb-5.smil/thumb.jpg?t=320&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 344,
+      "title": "SP og Mehl",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa19123026/64f09ecb-5.smil/thumb.jpg?t=369&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 460,
+      "title": "Cuba",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa19123026/64f09ecb-5.smil/thumb.jpg?t=486&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 598,
+      "title": "Nyhetsmeldinger",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa19123026/64f09ecb-5.smil/thumb.jpg?t=624&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 736,
+      "title": "Byggebransjen sliter",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa19123026/64f09ecb-5.smil/thumb.jpg?t=761&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 864,
+      "title": "Røde dager",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa19123026/64f09ecb-5.smil/thumb.jpg?t=890&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1000,
+      "title": "Ukraina",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa19123026/64f09ecb-5.smil/thumb.jpg?t=1025&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1109,
+      "title": "Skepsis Ukraina",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa19123026/64f09ecb-5.smil/thumb.jpg?t=1134&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1280,
+      "title": "Nyheter fra Norge",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa19123026/64f09ecb-5.smil/thumb.jpg?t=1305&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1383,
+      "title": "Pengebruk fyrverkeri",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa19123026/64f09ecb-5.smil/thumb.jpg?t=1409&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1493,
+      "title": "Sporten",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa19123026/64f09ecb-5.smil/thumb.jpg?t=1519&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1498,
+      "title": "Lynsjakk siste dag",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa19123026/64f09ecb-5.smil/thumb.jpg?t=1524&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1606,
+      "title": "Gjest Torstein Bae",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa19123026/64f09ecb-5.smil/thumb.jpg?t=1631&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1684,
+      "title": "Dekker dagen derpå",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa19123026/64f09ecb-5.smil/thumb.jpg?t=1709&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1780,
+      "title": "Hoppuke drømmestart",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa19123026/64f09ecb-5.smil/thumb.jpg?t=1806&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1847,
+      "title": "Værmelding",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa19123026/64f09ecb-5.smil/thumb.jpg?t=1873&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 2003,
+      "title": "Promo Nyhetsåret 30.des",
+      "img": "https://nrk-od-world-59.akamaized.net/open/ps/nnfa/nnfa19123026/64f09ecb-5.smil/thumb.jpg?t=2028&scale=1920x1080&v=high"
+    }
+  ]
+}
