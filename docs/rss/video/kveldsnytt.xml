@@ -8,18 +8,18 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>nrk-pod-feeder v1.5.1 (with help from python-podgen)</generator>
     <language>no</language>
-    <lastBuildDate>Mon, 28 Dec 2026 22:41:45 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 01:56:22 +0000</lastBuildDate>
     <pubDate>Mon, 28 Dec 2026 23:01:10 +0100</pubDate>
     <itunes:image href="https://bennokress.github.io/NRK-Pod-Feeds/assets/images/kveldsnytt-square.png" />
     <item>
       <title>Julegaver fyller hyllene</title>
       <description>Mange må bruke romjulen til å hente pakker på Posten.</description>
-      <guid isPermaLink="false">https://nrk-live-world.akamaized.net/nrk1-aazLbxCoSoSCpmxEcJtwya9zeMmuYAdyb!world/muxed.m3u8?adap=small&amp;aco=aac</guid>
-      <enclosure url="https://nrk-live-world.akamaized.net/nrk1-aazLbxCoSoSCpmxEcJtwya9zeMmuYAdyb!world/muxed.m3u8?adap=small&amp;aco=aac" length="0" type="application/vnd.apple.mpegurl" />
+      <guid isPermaLink="false">https://nrk-od-world-36.akamaized.net/open/ps/nnfa/nnfa23122826/8d1e0908-5.smil/muxed.m3u8?adap=small&amp;s=0&amp;aco=aac</guid>
+      <enclosure url="https://nrk-od-world-36.akamaized.net/open/ps/nnfa/nnfa23122826/8d1e0908-5.smil/muxed.m3u8?adap=small&amp;s=0&amp;aco=aac" length="0" type="application/vnd.apple.mpegurl" />
       <itunes:duration>11:26</itunes:duration>
       <pubDate>Mon, 28 Dec 2026 23:01:10 +0100</pubDate>
       <itunes:image href="https://gfx.nrk.no/YGAdnrwlGagV0gou11AB5gGD_u7-qYL1CyRsDFJ7BEHQ" />
-    <podcast:alternateEnclosure type="application/x-mpegURL" length="0" default="true" title="HLS Video Stream"><podcast:source uri="https://nrk-live-world.akamaized.net/nrk1-aazLbxCoSoSCpmxEcJtwya9zeMmuYAdyb!world/muxed.m3u8?adap=small&amp;aco=aac" /></podcast:alternateEnclosure><podcast:person role="host" href="https://www.nrk.no">NRK</podcast:person></item>
+    <psc:chapters version="1.2"><psc:chapter start="0:00" title="VIGNETT" image="https://nrk-od-world-36.akamaized.net/open/ps/nnfa/nnfa23122826/8d1e0908-5.smil/thumb.jpg?t=25&amp;scale=1920x1080&amp;v=high" /><psc:chapter start="0:31" title="Cuba-demo verden" image="https://nrk-od-world-36.akamaized.net/open/ps/nnfa/nnfa23122826/8d1e0908-5.smil/thumb.jpg?t=57&amp;scale=1920x1080&amp;v=high" /><psc:chapter start="2:03" title="Cuba-demo" image="https://nrk-od-world-36.akamaized.net/open/ps/nnfa/nnfa23122826/8d1e0908-5.smil/thumb.jpg?t=149&amp;scale=1920x1080&amp;v=high" /><psc:chapter start="3:27" title="Sp vil ha pårørandeombod" image="https://nrk-od-world-36.akamaized.net/open/ps/nnfa/nnfa23122826/8d1e0908-5.smil/thumb.jpg?t=232&amp;scale=1920x1080&amp;v=high" /><psc:chapter start="5:32" title="Pakker hoper seg opp på posten" image="https://nrk-od-world-36.akamaized.net/open/ps/nnfa/nnfa23122826/8d1e0908-5.smil/thumb.jpg?t=358&amp;scale=1920x1080&amp;v=high" /><psc:chapter start="7:06" title="NM-finale håndball menn" image="https://nrk-od-world-36.akamaized.net/open/ps/nnfa/nnfa23122826/8d1e0908-5.smil/thumb.jpg?t=451&amp;scale=1920x1080&amp;v=high" /><psc:chapter start="8:10" title="Frisk Storhamar" image="https://nrk-od-world-36.akamaized.net/open/ps/nnfa/nnfa23122826/8d1e0908-5.smil/thumb.jpg?t=516&amp;scale=1920x1080&amp;v=high" /><psc:chapter start="9:06" title="Lindvik best i kvalifisering." image="https://nrk-od-world-36.akamaized.net/open/ps/nnfa/nnfa23122826/8d1e0908-5.smil/thumb.jpg?t=572&amp;scale=1920x1080&amp;v=high" /><psc:chapter start="9:53" title="Været Kveldsnytt" image="https://nrk-od-world-36.akamaized.net/open/ps/nnfa/nnfa23122826/8d1e0908-5.smil/thumb.jpg?t=618&amp;scale=1920x1080&amp;v=high" /><psc:chapter start="11:06" title="AVSLUTT" image="https://nrk-od-world-36.akamaized.net/open/ps/nnfa/nnfa23122826/8d1e0908-5.smil/thumb.jpg?t=686.6&amp;scale=1920x1080&amp;v=high" /></psc:chapters><podcast:chapters url="https://cdn.jsdelivr.net/gh/bennokress/NRK-Pod-Feeds@main/docs/chapters/kveldsnytt-2026-12-28.json" type="application/json+chapters" /><podcast:alternateEnclosure type="application/x-mpegURL" length="0" default="true" title="HLS Video Stream"><podcast:source uri="https://nrk-od-world-36.akamaized.net/open/ps/nnfa/nnfa23122826/8d1e0908-5.smil/muxed.m3u8?adap=small&amp;s=0&amp;aco=aac" /></podcast:alternateEnclosure><podcast:person role="host" href="https://www.nrk.no">NRK</podcast:person></item>
     <item>
       <title>Hva skjer nå?</title>
       <description>Den første av to midlertidige våpenhviler er nettopp avsluttet.</description>

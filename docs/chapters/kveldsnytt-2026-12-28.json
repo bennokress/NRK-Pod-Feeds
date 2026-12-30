@@ -1,0 +1,58 @@
+{
+  "version": "1.2.0",
+  "title": "Julegaver fyller hyllene",
+  "author": "NRK",
+  "podcastName": "Kveldsnytt",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "VIGNETT",
+      "img": "https://nrk-od-world-36.akamaized.net/open/ps/nnfa/nnfa23122826/8d1e0908-5.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 31,
+      "title": "Cuba-demo verden",
+      "img": "https://nrk-od-world-36.akamaized.net/open/ps/nnfa/nnfa23122826/8d1e0908-5.smil/thumb.jpg?t=57&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 123,
+      "title": "Cuba-demo",
+      "img": "https://nrk-od-world-36.akamaized.net/open/ps/nnfa/nnfa23122826/8d1e0908-5.smil/thumb.jpg?t=149&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 207,
+      "title": "Sp vil ha pårørandeombod",
+      "img": "https://nrk-od-world-36.akamaized.net/open/ps/nnfa/nnfa23122826/8d1e0908-5.smil/thumb.jpg?t=232&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 332,
+      "title": "Pakker hoper seg opp på posten",
+      "img": "https://nrk-od-world-36.akamaized.net/open/ps/nnfa/nnfa23122826/8d1e0908-5.smil/thumb.jpg?t=358&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 426,
+      "title": "NM-finale håndball menn",
+      "img": "https://nrk-od-world-36.akamaized.net/open/ps/nnfa/nnfa23122826/8d1e0908-5.smil/thumb.jpg?t=451&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 490,
+      "title": "Frisk Storhamar",
+      "img": "https://nrk-od-world-36.akamaized.net/open/ps/nnfa/nnfa23122826/8d1e0908-5.smil/thumb.jpg?t=516&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 546,
+      "title": "Lindvik best i kvalifisering.",
+      "img": "https://nrk-od-world-36.akamaized.net/open/ps/nnfa/nnfa23122826/8d1e0908-5.smil/thumb.jpg?t=572&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 593,
+      "title": "Været Kveldsnytt",
+      "img": "https://nrk-od-world-36.akamaized.net/open/ps/nnfa/nnfa23122826/8d1e0908-5.smil/thumb.jpg?t=618&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 666,
+      "title": "AVSLUTT",
+      "img": "https://nrk-od-world-36.akamaized.net/open/ps/nnfa/nnfa23122826/8d1e0908-5.smil/thumb.jpg?t=686.6&scale=1920x1080&v=high"
+    }
+  ]
+}
