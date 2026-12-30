@@ -1,0 +1,53 @@
+{
+  "version": "1.2.0",
+  "title": "Tenåring omkom",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen 21",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "Dagsrevyen 21",
+      "img": "https://nrk-od-world-22.akamaized.net/open/ps/nnfa/nnfa21123026/49da679a-6.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 27,
+      "title": "Død skibakken",
+      "img": "https://nrk-od-world-22.akamaized.net/open/ps/nnfa/nnfa21123026/49da679a-6.smil/thumb.jpg?t=53&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 92,
+      "title": "Overvåkningsfly",
+      "img": "https://nrk-od-world-22.akamaized.net/open/ps/nnfa/nnfa21123026/49da679a-6.smil/thumb.jpg?t=118&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 192,
+      "title": "DAGSREVYPAKKE",
+      "img": "https://nrk-od-world-22.akamaized.net/open/ps/nnfa/nnfa21123026/49da679a-6.smil/thumb.jpg?t=218&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 287,
+      "title": "Sæddonasjon",
+      "img": "https://nrk-od-world-22.akamaized.net/open/ps/nnfa/nnfa21123026/49da679a-6.smil/thumb.jpg?t=313&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 392,
+      "title": "Magnus Carlsen",
+      "img": "https://nrk-od-world-22.akamaized.net/open/ps/nnfa/nnfa21123026/49da679a-6.smil/thumb.jpg?t=417&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 427,
+      "title": "Langrenn",
+      "img": "https://nrk-od-world-22.akamaized.net/open/ps/nnfa/nnfa21123026/49da679a-6.smil/thumb.jpg?t=453&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 532,
+      "title": "Været",
+      "img": "https://nrk-od-world-22.akamaized.net/open/ps/nnfa/nnfa21123026/49da679a-6.smil/thumb.jpg?t=558&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 583,
+      "title": "AVSLUTT",
+      "img": "https://nrk-od-world-22.akamaized.net/open/ps/nnfa/nnfa21123026/49da679a-6.smil/thumb.jpg?t=602.55&scale=1920x1080&v=high"
+    }
+  ]
+}
