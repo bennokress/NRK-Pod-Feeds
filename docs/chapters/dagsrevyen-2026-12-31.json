@@ -1,0 +1,93 @@
+{
+  "version": "1.2.0",
+  "title": "Taler til folket",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen",
+  "chapters": [
+    {
+      "startTime": 10,
+      "title": "Dagsrevyen",
+      "img": "https://nrk-od-world-83.akamaized.net/open/ps/nnfa/nnfa19123126/6d3adba1-5.smil/thumb.jpg?t=36&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 38,
+      "title": "Nyttårsfeiring",
+      "img": "https://nrk-od-world-83.akamaized.net/open/ps/nnfa/nnfa19123126/6d3adba1-5.smil/thumb.jpg?t=63&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 77,
+      "title": "Kongens nyttårstale",
+      "img": "https://nrk-od-world-83.akamaized.net/open/ps/nnfa/nnfa19123126/6d3adba1-5.smil/thumb.jpg?t=102&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 284,
+      "title": "Nyttår og våpenhvile",
+      "img": "https://nrk-od-world-83.akamaized.net/open/ps/nnfa/nnfa19123126/6d3adba1-5.smil/thumb.jpg?t=310&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 442,
+      "title": "Direkte: Kyiv",
+      "img": "https://nrk-od-world-83.akamaized.net/open/ps/nnfa/nnfa19123126/6d3adba1-5.smil/thumb.jpg?t=468&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 542,
+      "title": "Direkte: Washington",
+      "img": "https://nrk-od-world-83.akamaized.net/open/ps/nnfa/nnfa19123126/6d3adba1-5.smil/thumb.jpg?t=567&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 641,
+      "title": "Vold sykehjem",
+      "img": "https://nrk-od-world-83.akamaized.net/open/ps/nnfa/nnfa19123126/6d3adba1-5.smil/thumb.jpg?t=666&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 745,
+      "title": "Nyhetsmeldinger",
+      "img": "https://nrk-od-world-83.akamaized.net/open/ps/nnfa/nnfa19123126/6d3adba1-5.smil/thumb.jpg?t=771&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 856,
+      "title": "Familieinnvandring",
+      "img": "https://nrk-od-world-83.akamaized.net/open/ps/nnfa/nnfa19123126/6d3adba1-5.smil/thumb.jpg?t=881&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1000,
+      "title": "Norge OSSE",
+      "img": "https://nrk-od-world-83.akamaized.net/open/ps/nnfa/nnfa19123126/6d3adba1-5.smil/thumb.jpg?t=1026&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1097,
+      "title": "Direkte: Veterinærforening",
+      "img": "https://nrk-od-world-83.akamaized.net/open/ps/nnfa/nnfa19123126/6d3adba1-5.smil/thumb.jpg?t=1122&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1188,
+      "title": "Årets døde",
+      "img": "https://nrk-od-world-83.akamaized.net/open/ps/nnfa/nnfa19123126/6d3adba1-5.smil/thumb.jpg?t=1214&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1286,
+      "title": "Utenriksnyheter",
+      "img": "https://nrk-od-world-83.akamaized.net/open/ps/nnfa/nnfa19123126/6d3adba1-5.smil/thumb.jpg?t=1311&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1381,
+      "title": "Hoppuka",
+      "img": "https://nrk-od-world-83.akamaized.net/open/ps/nnfa/nnfa19123126/6d3adba1-5.smil/thumb.jpg?t=1407&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1449,
+      "title": "Tour de Ski vær",
+      "img": "https://nrk-od-world-83.akamaized.net/open/ps/nnfa/nnfa19123126/6d3adba1-5.smil/thumb.jpg?t=1475&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1517,
+      "title": "Værmelding",
+      "img": "https://nrk-od-world-83.akamaized.net/open/ps/nnfa/nnfa19123126/6d3adba1-5.smil/thumb.jpg?t=1542&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1672,
+      "title": "Nyttårsforsetter",
+      "img": "https://nrk-od-world-83.akamaized.net/open/ps/nnfa/nnfa19123126/6d3adba1-5.smil/thumb.jpg?t=1697&scale=1920x1080&v=high"
+    }
+  ]
+}
