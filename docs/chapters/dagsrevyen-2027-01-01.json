@@ -1,0 +1,103 @@
+{
+  "version": "1.2.0",
+  "title": "Generasjonskutt innført",
+  "author": "NRK",
+  "podcastName": "Dagsrevyen",
+  "chapters": [
+    {
+      "startTime": 9,
+      "title": "Dagsrevyen",
+      "img": "https://nrk-od-world-29.akamaized.net/open/ps/nnfa/nnfa19010127/9737a8b9-5.smil/thumb.jpg?t=35&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 56,
+      "title": "Beredskap",
+      "img": "https://nrk-od-world-29.akamaized.net/open/ps/nnfa/nnfa19010127/9737a8b9-5.smil/thumb.jpg?t=81&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 203,
+      "title": "Utenriksnyheter",
+      "img": "https://nrk-od-world-29.akamaized.net/open/ps/nnfa/nnfa19010127/9737a8b9-5.smil/thumb.jpg?t=229&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 344,
+      "title": "Nyhetsmeldinger",
+      "img": "https://nrk-od-world-29.akamaized.net/open/ps/nnfa/nnfa19010127/9737a8b9-5.smil/thumb.jpg?t=370&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 417,
+      "title": "Nyttårsfeiring Norge",
+      "img": "https://nrk-od-world-29.akamaized.net/open/ps/nnfa/nnfa19010127/9737a8b9-5.smil/thumb.jpg?t=443&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 532,
+      "title": "Røykfri generasjon",
+      "img": "https://nrk-od-world-29.akamaized.net/open/ps/nnfa/nnfa19010127/9737a8b9-5.smil/thumb.jpg?t=557&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 650,
+      "title": "Økonomiåret 2026",
+      "img": "https://nrk-od-world-29.akamaized.net/open/ps/nnfa/nnfa19010127/9737a8b9-5.smil/thumb.jpg?t=676&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 755,
+      "title": "Direkte: Sindre Heyerdahl",
+      "img": "https://nrk-od-world-29.akamaized.net/open/ps/nnfa/nnfa19010127/9737a8b9-5.smil/thumb.jpg?t=781&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 848,
+      "title": "Senterpartiet",
+      "img": "https://nrk-od-world-29.akamaized.net/open/ps/nnfa/nnfa19010127/9737a8b9-5.smil/thumb.jpg?t=873&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 987,
+      "title": "Nyttårsfeiring",
+      "img": "https://nrk-od-world-29.akamaized.net/open/ps/nnfa/nnfa19010127/9737a8b9-5.smil/thumb.jpg?t=1012&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1095,
+      "title": "Sametingspresidenten",
+      "img": "https://nrk-od-world-29.akamaized.net/open/ps/nnfa/nnfa19010127/9737a8b9-5.smil/thumb.jpg?t=1121&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1131,
+      "title": "Frederiksen tale",
+      "img": "https://nrk-od-world-29.akamaized.net/open/ps/nnfa/nnfa19010127/9737a8b9-5.smil/thumb.jpg?t=1156&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1204,
+      "title": "Dødsulykker trafikken",
+      "img": "https://nrk-od-world-29.akamaized.net/open/ps/nnfa/nnfa19010127/9737a8b9-5.smil/thumb.jpg?t=1230&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1305,
+      "title": "Nyttårsbarn",
+      "img": "https://nrk-od-world-29.akamaized.net/open/ps/nnfa/nnfa19010127/9737a8b9-5.smil/thumb.jpg?t=1330&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1403,
+      "title": "Sporten",
+      "img": "https://nrk-od-world-29.akamaized.net/open/ps/nnfa/nnfa19010127/9737a8b9-5.smil/thumb.jpg?t=1428&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1409,
+      "title": "Nyttårshopprenn",
+      "img": "https://nrk-od-world-29.akamaized.net/open/ps/nnfa/nnfa19010127/9737a8b9-5.smil/thumb.jpg?t=1435&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1485,
+      "title": "Seier Klæbo",
+      "img": "https://nrk-od-world-29.akamaized.net/open/ps/nnfa/nnfa19010127/9737a8b9-5.smil/thumb.jpg?t=1510&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1528,
+      "title": "Langrenn",
+      "img": "https://nrk-od-world-29.akamaized.net/open/ps/nnfa/nnfa19010127/9737a8b9-5.smil/thumb.jpg?t=1553&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 1594,
+      "title": "Værmelding",
+      "img": "https://nrk-od-world-29.akamaized.net/open/ps/nnfa/nnfa19010127/9737a8b9-5.smil/thumb.jpg?t=1619&scale=1920x1080&v=high"
+    }
+  ]
+}
