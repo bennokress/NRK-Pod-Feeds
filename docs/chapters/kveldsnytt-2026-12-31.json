@@ -1,0 +1,73 @@
+{
+  "version": "1.2.0",
+  "title": "Godt nytt år!",
+  "author": "NRK",
+  "podcastName": "Kveldsnytt",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "VIGNETT",
+      "img": "https://nrk-od-world-09.akamaized.net/open/ps/nnfa/nnfa23123126/13e81ae0-5.smil/thumb.jpg?t=26&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 23,
+      "title": "Kongens nyttårstale",
+      "img": "https://nrk-od-world-09.akamaized.net/open/ps/nnfa/nnfa23123126/13e81ae0-5.smil/thumb.jpg?t=49&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 157,
+      "title": "Putins tale",
+      "img": "https://nrk-od-world-09.akamaized.net/open/ps/nnfa/nnfa23123126/13e81ae0-5.smil/thumb.jpg?t=182&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 198,
+      "title": "Macrons tale",
+      "img": "https://nrk-od-world-09.akamaized.net/open/ps/nnfa/nnfa23123126/13e81ae0-5.smil/thumb.jpg?t=223&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 243,
+      "title": "Vold sykehjem",
+      "img": "https://nrk-od-world-09.akamaized.net/open/ps/nnfa/nnfa23123126/13e81ae0-5.smil/thumb.jpg?t=269&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 279,
+      "title": "Nyttårsfeiring",
+      "img": "https://nrk-od-world-09.akamaized.net/open/ps/nnfa/nnfa23123126/13e81ae0-5.smil/thumb.jpg?t=305&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 294,
+      "title": "Direkte:",
+      "img": "https://nrk-od-world-09.akamaized.net/open/ps/nnfa/nnfa23123126/13e81ae0-5.smil/thumb.jpg?t=319&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 449,
+      "title": "Fyrverkeri Bodø",
+      "img": "https://nrk-od-world-09.akamaized.net/open/ps/nnfa/nnfa23123126/13e81ae0-5.smil/thumb.jpg?t=475&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 477,
+      "title": "Feiring New York",
+      "img": "https://nrk-od-world-09.akamaized.net/open/ps/nnfa/nnfa23123126/13e81ae0-5.smil/thumb.jpg?t=503&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 527,
+      "title": "Taxi nyttårsaften",
+      "img": "https://nrk-od-world-09.akamaized.net/open/ps/nnfa/nnfa23123126/13e81ae0-5.smil/thumb.jpg?t=553&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 639,
+      "title": "Fyrverkeri",
+      "img": "https://nrk-od-world-09.akamaized.net/open/ps/nnfa/nnfa23123126/13e81ae0-5.smil/thumb.jpg?t=664&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 665,
+      "title": "Været Kveldsnytt",
+      "img": "https://nrk-od-world-09.akamaized.net/open/ps/nnfa/nnfa23123126/13e81ae0-5.smil/thumb.jpg?t=691&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 728,
+      "title": "AVSLUTT",
+      "img": "https://nrk-od-world-09.akamaized.net/open/ps/nnfa/nnfa23123126/13e81ae0-5.smil/thumb.jpg?t=750.72&scale=1920x1080&v=high"
+    }
+  ]
+}
