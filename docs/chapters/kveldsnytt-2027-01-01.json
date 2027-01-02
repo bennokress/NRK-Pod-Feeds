@@ -1,0 +1,73 @@
+{
+  "version": "1.2.0",
+  "title": "Blodig nyttårsdag",
+  "author": "NRK",
+  "podcastName": "Kveldsnytt",
+  "chapters": [
+    {
+      "startTime": 0,
+      "title": "VIGNETT",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa23010127/e04d8690-6.smil/thumb.jpg?t=25&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 34,
+      "title": "Gaza-nyttår-010127-dr23",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa23010127/e04d8690-6.smil/thumb.jpg?t=59&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 128,
+      "title": "Ukraina",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa23010127/e04d8690-6.smil/thumb.jpg?t=153&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 166,
+      "title": "Storbritannia",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa23010127/e04d8690-6.smil/thumb.jpg?t=192&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 193,
+      "title": "Skred i Kashmir",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa23010127/e04d8690-6.smil/thumb.jpg?t=219&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 225,
+      "title": "Støres tale",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa23010127/e04d8690-6.smil/thumb.jpg?t=250&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 351,
+      "title": "Kongelig taffel",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa23010127/e04d8690-6.smil/thumb.jpg?t=377&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 394,
+      "title": "Mehl er motivert for å jobbe i norsk politikk",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa23010127/e04d8690-6.smil/thumb.jpg?t=420&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 534,
+      "title": "Langrenn",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa23010127/e04d8690-6.smil/thumb.jpg?t=560&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 591,
+      "title": "Skiskyting",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa23010127/e04d8690-6.smil/thumb.jpg?t=617&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 660,
+      "title": "Alpint",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa23010127/e04d8690-6.smil/thumb.jpg?t=685&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 731,
+      "title": "Været Kveldsnytt",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa23010127/e04d8690-6.smil/thumb.jpg?t=756&scale=1920x1080&v=high"
+    },
+    {
+      "startTime": 795,
+      "title": "AVSLUTT",
+      "img": "https://nrk-od-world-55.akamaized.net/open/ps/nnfa/nnfa23010127/e04d8690-6.smil/thumb.jpg?t=814.6&scale=1920x1080&v=high"
+    }
+  ]
+}
